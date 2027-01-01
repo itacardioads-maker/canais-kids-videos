@@ -1,6 +1,6 @@
 # Pula pula Kids
 
-6 vídeos e 11 shorts, prontos para publicar no YouTube. Conteúdo para crianças: sim, em todos.
+7 vídeos e 15 shorts, prontos para publicar no YouTube. Conteúdo para crianças: sim, em todos.
 
 Foto de perfil: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/pula-pula-kids-foto-de-perfil.png
 
@@ -188,6 +188,36 @@ Tags:
 
 ```text
 pula pula kids, lavar as mãos, higiene infantil, como lavar as mãos, hora do banho, bolhas de sabão, música educativa
+```
+
+Conteúdo para crianças: sim
+
+### De que cor eu pulei? | Mistura de cores para crianças
+
+Tipo: vídeo, 2 min 7 s, 1920x1080, 88 MB
+
+Adicionado em: 01/01/2027 às 17:18
+
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/07-de-que-cor-eu-pulei.mp4
+
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/07-de-que-cor-eu-pulei-capa.jpg
+
+Título:
+
+```text
+De que cor eu pulei? | Mistura de cores para crianças
+```
+
+Descrição:
+
+```text
+Amarelo com azul, mistura, mistura... de que cor ficou? A fábrica de tintas derrama as cores e a turma pula na poça para descobrir o verde, o laranja e o roxo. Depois, você adivinha! #pulapulakids #desenhoinfantil
+```
+
+Tags:
+
+```text
+pula pula kids, cores, mistura de cores, aprender as cores, verde, laranja, roxo, jogo de adivinhar
 ```
 
 Conteúdo para crianças: sim
@@ -520,6 +550,126 @@ Tags:
 
 ```text
 pula pula kids, respiração para crianças, balão, calma, shorts
+```
+
+Conteúdo para crianças: sim
+
+### Lava as mãos com a gente!
+
+Tipo: short, 28 s, 1080x1920, 17 MB
+
+Adicionado em: 01/01/2027 às 17:18
+
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/12-lava-as-maos.mp4
+
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/12-lava-as-maos-capa.jpg
+
+Título:
+
+```text
+Lava as mãos com a gente!
+```
+
+Descrição:
+
+```text
+Vinte segundos, cinco lugares para esfregar. Agora é a sua vez! #pulapulakids #desenhoinfantil #shorts
+```
+
+Tags:
+
+```text
+pula pula kids, lavar as mãos, higiene, bolhas, shorts
+```
+
+Conteúdo para crianças: sim
+
+### Vermelho com amarelo dá...
+
+Tipo: short, 17 s, 1080x1920, 6 MB
+
+Adicionado em: 01/01/2027 às 17:18
+
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/13-vermelho-com-amarelo.mp4
+
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/13-vermelho-com-amarelo-capa.jpg
+
+Título:
+
+```text
+Vermelho com amarelo dá...
+```
+
+Descrição:
+
+```text
+Que cor vai dar? Fala antes do Tum pular! #pulapulakids #desenhoinfantil #shorts
+```
+
+Tags:
+
+```text
+pula pula kids, cores, mistura de cores, laranja, adivinha, shorts
+```
+
+Conteúdo para crianças: sim
+
+### Que cor vai dar?
+
+Tipo: short, 29 s, 1080x1920, 10 MB
+
+Adicionado em: 01/01/2027 às 17:18
+
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/14-que-cor-vai-dar.mp4
+
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/14-que-cor-vai-dar-capa.jpg
+
+Título:
+
+```text
+Que cor vai dar?
+```
+
+Descrição:
+
+```text
+Amarelo com azul, azul com vermelho... adivinha as duas! #pulapulakids #desenhoinfantil #shorts
+```
+
+Tags:
+
+```text
+pula pula kids, cores, mistura de cores, verde, roxo, adivinha, shorts
+```
+
+Conteúdo para crianças: sim
+
+### Conta de trás para frente!
+
+Tipo: short, 13 s, 1080x1920, 12 MB
+
+Adicionado em: 01/01/2027 às 17:18
+
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/15-conta-de-tras-para-frente.mp4
+
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/15-conta-de-tras-para-frente-capa.jpg
+
+Título:
+
+```text
+Conta de trás para frente!
+```
+
+Descrição:
+
+```text
+Dez, nove, oito... pula com a turma até o um. #pulapulakids #desenhoinfantil #shorts
+```
+
+Tags:
+
+```text
+pula pula kids, contar de trás para frente, números, amarelinha, shorts
 ```
 
 Conteúdo para crianças: sim

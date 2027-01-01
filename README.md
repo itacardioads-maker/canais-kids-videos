@@ -1,8 +1,8 @@
 # Canais infantis: vídeos para publicar no YouTube
 
-31 vídeos e 84 shorts de 9 canais. Cada canal traz o link direto do MP4, a capa, o título, a descrição e as tags. Conteúdo para crianças: sim, em todos.
+32 vídeos e 88 shorts de 9 canais. Cada canal traz o link direto do MP4, a capa, o título, a descrição e as tags. Conteúdo para crianças: sim, em todos.
 
-- **[Pula pula Kids](https://github.com/itacardioads-maker/canais-kids-videos/tree/main/pula-pula-kids)**: 6 vídeos e 11 shorts. Lista em texto: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/lista.txt
+- **[Pula pula Kids](https://github.com/itacardioads-maker/canais-kids-videos/tree/main/pula-pula-kids)**: 7 vídeos e 15 shorts. Lista em texto: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/lista.txt
 - **[Estrelinha Kids](https://github.com/itacardioads-maker/canais-kids-videos/tree/main/estrelinha-kids)**: 2 vídeos e 9 shorts. Lista em texto: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/lista.txt
 - **[Brinca mundo](https://github.com/itacardioads-maker/canais-kids-videos/tree/main/brinca-mundo)**: 2 vídeos e 1 short. Lista em texto: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/lista.txt
 - **[Planeta dos pequenos](https://github.com/itacardioads-maker/canais-kids-videos/tree/main/planeta-dos-pequenos)**: 3 vídeos e 8 shorts. Lista em texto: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/lista.txt

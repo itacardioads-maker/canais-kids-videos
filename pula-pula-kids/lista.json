@@ -3,8 +3,8 @@
  "pagina": "https://github.com/itacardioads-maker/canais-kids-videos/tree/main/pula-pula-kids",
  "foto_de_perfil": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/pula-pula-kids-foto-de-perfil.png",
  "capa_do_canal": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/pula-pula-kids-capa.jpg",
- "videos": 6,
- "shorts": 11,
+ "videos": 7,
+ "shorts": 15,
  "itens": [
   {
    "tipo": "video",
@@ -82,6 +82,19 @@
    "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/06-lava-lava-bolha-capa.jpg",
    "descricao": "Palma com palma, as costas, entre os dedos, o dedão e as unhas! Conte até dez duas vezes com a turma: são vinte segundos, o tempo certo para deixar as mãos limpinhas. #pulapulakids #desenhoinfantil",
    "tags": "pula pula kids, lavar as mãos, higiene infantil, como lavar as mãos, hora do banho, bolhas de sabão, música educativa",
+   "conteudo_para_criancas": true
+  },
+  {
+   "tipo": "video",
+   "adicionado_em": "2027-01-01T17:18:00-03:00",
+   "titulo": "De que cor eu pulei? | Mistura de cores para crianças",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/07-de-que-cor-eu-pulei.mp4",
+   "tamanho_bytes": 87727533,
+   "duracao_segundos": 127,
+   "resolucao": "1920x1080",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/07-de-que-cor-eu-pulei-capa.jpg",
+   "descricao": "Amarelo com azul, mistura, mistura... de que cor ficou? A fábrica de tintas derrama as cores e a turma pula na poça para descobrir o verde, o laranja e o roxo. Depois, você adivinha! #pulapulakids #desenhoinfantil",
+   "tags": "pula pula kids, cores, mistura de cores, aprender as cores, verde, laranja, roxo, jogo de adivinhar",
    "conteudo_para_criancas": true
   },
   {
@@ -225,6 +238,58 @@
    "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/11-sopra-o-balao-capa.jpg",
    "descricao": "Três respirações bem calmas e o balão sai voando. #pulapulakids #desenhoinfantil #shorts",
    "tags": "pula pula kids, respiração para crianças, balão, calma, shorts",
+   "conteudo_para_criancas": true
+  },
+  {
+   "tipo": "short",
+   "adicionado_em": "2027-01-01T17:18:00-03:00",
+   "titulo": "Lava as mãos com a gente!",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/12-lava-as-maos.mp4",
+   "tamanho_bytes": 17363784,
+   "duracao_segundos": 28,
+   "resolucao": "1080x1920",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/12-lava-as-maos-capa.jpg",
+   "descricao": "Vinte segundos, cinco lugares para esfregar. Agora é a sua vez! #pulapulakids #desenhoinfantil #shorts",
+   "tags": "pula pula kids, lavar as mãos, higiene, bolhas, shorts",
+   "conteudo_para_criancas": true
+  },
+  {
+   "tipo": "short",
+   "adicionado_em": "2027-01-01T17:18:00-03:00",
+   "titulo": "Vermelho com amarelo dá...",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/13-vermelho-com-amarelo.mp4",
+   "tamanho_bytes": 5964502,
+   "duracao_segundos": 17,
+   "resolucao": "1080x1920",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/13-vermelho-com-amarelo-capa.jpg",
+   "descricao": "Que cor vai dar? Fala antes do Tum pular! #pulapulakids #desenhoinfantil #shorts",
+   "tags": "pula pula kids, cores, mistura de cores, laranja, adivinha, shorts",
+   "conteudo_para_criancas": true
+  },
+  {
+   "tipo": "short",
+   "adicionado_em": "2027-01-01T17:18:00-03:00",
+   "titulo": "Que cor vai dar?",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/14-que-cor-vai-dar.mp4",
+   "tamanho_bytes": 10390146,
+   "duracao_segundos": 29,
+   "resolucao": "1080x1920",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/14-que-cor-vai-dar-capa.jpg",
+   "descricao": "Amarelo com azul, azul com vermelho... adivinha as duas! #pulapulakids #desenhoinfantil #shorts",
+   "tags": "pula pula kids, cores, mistura de cores, verde, roxo, adivinha, shorts",
+   "conteudo_para_criancas": true
+  },
+  {
+   "tipo": "short",
+   "adicionado_em": "2027-01-01T17:18:00-03:00",
+   "titulo": "Conta de trás para frente!",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/15-conta-de-tras-para-frente.mp4",
+   "tamanho_bytes": 11594810,
+   "duracao_segundos": 13,
+   "resolucao": "1080x1920",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/15-conta-de-tras-para-frente-capa.jpg",
+   "descricao": "Dez, nove, oito... pula com a turma até o um. #pulapulakids #desenhoinfantil #shorts",
+   "tags": "pula pula kids, contar de trás para frente, números, amarelinha, shorts",
    "conteudo_para_criancas": true
   }
  ]
