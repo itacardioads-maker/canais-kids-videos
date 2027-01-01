@@ -1,5 +1,5 @@
 CANAL: Brinca mundo
-2 vídeos e 1 short
+3 vídeos e 15 shorts
 Foto de perfil: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/brinca-mundo-foto-de-perfil.png
 Capa do canal: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/brinca-mundo-capa.jpg
 
@@ -12,6 +12,17 @@ Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/ma
 Descrição:
 Toquinho é um barquinho azul que não sabe cantar. Ele só sabe fazer toc. Até o dia em que a neblina de algodão chega, e esse é o único som que todo mundo consegue encontrar. Uma história sobre o seu jeito, que é só seu. Palavra nova: grazie.
 Tags: historinha infantil, história para crianças, Veneza, brinquedo de madeira, aprender italiano, autoestima, Brinca mundo
+Conteúdo para crianças: sim
+
+---
+Tipo: vídeo
+Adicionado em: 01/01/2027 às 19:05
+Título: A Festa das Cores Fujonas | Aprenda as cores no México de brinquedo
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/04-a-festa-das-cores-fujonas.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/04-a-festa-das-cores-fujonas-capa.jpg
+Descrição:
+As cores fugiram no dia da festa. Adivinhe onde cada uma se escondeu e descubra o que nasce quando duas se misturam. Palavra nova: gracias.
+Tags: aprender as cores, misturar cores, historinha infantil, México, educativo, Brinca mundo
 Conteúdo para crianças: sim
 
 ---
@@ -34,4 +45,158 @@ Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/ma
 Descrição:
 A torre de Paris não para de rir: tem alguma coisa fazendo cosquinha lá no alto! Quem alcança? Palavra nova: merci.
 Tags: short infantil, Paris, girafa, historinha curta, aprender francês, Brinca mundo
+Conteúdo para crianças: sim
+
+---
+Tipo: short
+Adicionado em: 01/01/2027 às 19:05
+Título: Cada barquinho tem uma canção #shorts
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s2-cada-barquinho-tem-uma-cancao.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s2-cada-barquinho-tem-uma-cancao-capa.jpg
+Descrição:
+O vermelho canta fininho, o amarelo canta grosso e o verde canta tremidinho. Qual é o seu preferido?
+Tags: short infantil, Veneza, barquinho, sons, música para crianças, Brinca mundo
+Conteúdo para crianças: sim
+
+---
+Tipo: short
+Adicionado em: 01/01/2027 às 19:05
+Título: O barquinho que só fazia toc #shorts
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s3-o-barquinho-que-so-fazia-toc.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s3-o-barquinho-que-so-fazia-toc-capa.jpg
+Descrição:
+Toquinho não sabe cantar. Ele só sabe fazer toc. E você, acha isso legal?
+Tags: short infantil, barquinho, autoestima, historinha curta, Veneza, Brinca mundo
+Conteúdo para crianças: sim
+
+---
+Tipo: short
+Adicionado em: 01/01/2027 às 19:05
+Título: Qual som é diferente de todos? #shorts
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s4-qual-som-e-diferente-de-todos.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s4-qual-som-e-diferente-de-todos-capa.jpg
+Descrição:
+A neblina de algodão chegou e ninguém acha ninguém. Qual é o único som diferente?
+Tags: short infantil, adivinha, sons, Veneza, historinha curta, Brinca mundo
+Conteúdo para crianças: sim
+
+---
+Tipo: short
+Adicionado em: 01/01/2027 às 19:05
+Título: Como se fala oi em 4 países #shorts
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s5-como-se-fala-oi-em-4-paises.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s5-como-se-fala-oi-em-4-paises-capa.jpg
+Descrição:
+Ciao, konnichiwa, bonjour e jambo! Cante com o Giro, a Rodinha e a Zuni.
+Tags: short infantil, dizer oi, idiomas, música infantil, bom dia, Brinca mundo
+Conteúdo para crianças: sim
+
+---
+Tipo: short
+Adicionado em: 01/01/2027 às 19:05
+Título: Oi no México, na Índia, em Londres e no Brasil #shorts
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s6-oi-no-mexico-india-londres-e-brasil.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s6-oi-no-mexico-india-londres-e-brasil-capa.jpg
+Descrição:
+Hola, namastê, hello e oi! Qual você já sabia?
+Tags: short infantil, dizer oi, idiomas, música infantil, bom dia, Brinca mundo
+Conteúdo para crianças: sim
+
+---
+Tipo: short
+Adicionado em: 01/01/2027 às 19:05
+Título: Amarelo com azul faz... #shorts
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s9-amarelo-com-azul-faz.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s9-amarelo-com-azul-faz-capa.jpg
+Descrição:
+A Zuni derrubou a tinta e uma cor nova nasceu. Você adivinha qual?
+Tags: short infantil, aprender as cores, misturar cores, tinta, educativo, Brinca mundo
+Conteúdo para crianças: sim
+
+---
+Tipo: short
+Adicionado em: 01/01/2027 às 19:05
+Título: Onde o vermelho se escondeu? #shorts
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s16-onde-o-vermelho-se-escondeu.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s16-onde-o-vermelho-se-escondeu-capa.jpg
+Descrição:
+Ele gosta de coisa quente, mora na pimenta e no morango. Adivinhou? Ajude o Giro, a Rodinha e a Zuni a achar as cores fujonas.
+Tags: short infantil, aprender as cores, adivinha, vermelho, amarelo, México, Brinca mundo
+Conteúdo para crianças: sim
+
+---
+Tipo: short
+Adicionado em: 01/01/2027 às 19:05
+Título: A cor que mora no céu #shorts
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s17-a-cor-que-mora-no-ceu.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s17-a-cor-que-mora-no-ceu-capa.jpg
+Descrição:
+Ela gosta do alto, mora no céu e no fundo do tacho de água. Que cor é essa?
+Tags: short infantil, aprender as cores, azul, adivinha, educativo, Brinca mundo
+Conteúdo para crianças: sim
+
+---
+Tipo: short
+Adicionado em: 01/01/2027 às 19:05
+Título: Seis bandeirinhas, seis cores #shorts
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s18-seis-bandeirinhas-seis-cores.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s18-seis-bandeirinhas-seis-cores-capa.jpg
+Descrição:
+Vermelha, amarela, azul, verde, laranja e roxa. Fale o nome de cada cor junto com o Giro!
+Tags: short infantil, nomes das cores, aprender as cores, bandeirinhas, educativo, Brinca mundo
+Conteúdo para crianças: sim
+
+---
+Tipo: short
+Adicionado em: 01/01/2027 às 19:05
+Título: Como se diz obrigado no México? #shorts
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s19-como-se-diz-obrigado-no-mexico.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s19-como-se-diz-obrigado-no-mexico-capa.jpg
+Descrição:
+Gracias! Fale junto com o Giro, a Rodinha e a Zuni e agradeça até às cores.
+Tags: short infantil, aprender espanhol, obrigado, gracias, México, Brinca mundo
+Conteúdo para crianças: sim
+
+---
+Tipo: short
+Adicionado em: 01/01/2027 às 19:05
+Título: Abre a mala e vem cantar! #shorts
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s20-abre-a-mala-e-vem-cantar.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s20-abre-a-mala-e-vem-cantar-capa.jpg
+Descrição:
+Bom dia, mundo! A mala do Giro abriu e a turma já está dançando. Dance também!
+Tags: short infantil, música infantil, bom dia, dançar, música animada, Brinca mundo
+Conteúdo para crianças: sim
+
+---
+Tipo: short
+Adicionado em: 01/01/2027 às 19:05
+Título: Um, dois, três, bate palma! #shorts
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s21-um-dois-tres-bate-palma.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s21-um-dois-tres-bate-palma-capa.jpg
+Descrição:
+O toc-toc do Toquinho é certinho, certinho. Bata palma no ritmo dele!
+Tags: short infantil, bater palma, ritmo, contar até 3, Veneza, Brinca mundo
+Conteúdo para crianças: sim
+
+---
+Tipo: short
+Adicionado em: 01/01/2027 às 19:05
+Título: Toquinho toma coragem #shorts
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s22-toquinho-toma-coragem.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s22-toquinho-toma-coragem-capa.jpg
+Descrição:
+E se ninguém gostar do meu som? Com os amigos do lado, Toquinho tenta. Olha quem vem atrás do toc-toc!
+Tags: short infantil, coragem, amizade, barquinho, Veneza, Brinca mundo
+Conteúdo para crianças: sim
+
+---
+Tipo: short
+Adicionado em: 01/01/2027 às 19:05
+Título: A noite das janelas acesas #shorts
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s23-a-noite-das-janelas-acesas.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s23-a-noite-das-janelas-acesas-capa.jpg
+Descrição:
+As janelas de Veneza se acenderam e os barquinhos cantaram juntos. Cada um do seu jeito!
+Tags: short infantil, hora de dormir, música calma, barquinho, Veneza, Brinca mundo
 Conteúdo para crianças: sim
