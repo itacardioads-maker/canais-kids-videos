@@ -1,0 +1,58 @@
+{
+ "canal": "Encanto da criança",
+ "pagina": "https://github.com/itacardioads-maker/canais-kids-videos/tree/main/encanto-da-crianca",
+ "foto_de_perfil": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/encanto-da-crianca-foto-de-perfil.png",
+ "capa_do_canal": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/encanto-da-crianca-capa.jpg",
+ "videos": 2,
+ "shorts": 2,
+ "itens": [
+  {
+   "tipo": "video",
+   "titulo": "O Riso do Urso Bento 🧸 Historinha Infantil sobre Contar a Verdade | Encanto da criança",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/o-riso-do-urso-bento.mp4",
+   "tamanho_bytes": 32841010,
+   "duracao_segundos": 242,
+   "resolucao": "1920x1080",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/o-riso-do-urso-bento-capa.jpg",
+   "descricao": "O Davi deu suco de uva para o Urso Bento, e o riso do urso parou! E agora?\n\nDe mãos dadas com a Clara, ele conta tudo para a Vó Nena, no Hospital dos Brinquedos. Uma historinha carinhosa sobre errar, contar a verdade, esperar um pouquinho e consertar junto.\n\nPara conversar depois: e você, já consertou alguma coisa com a ajuda de alguém?\n\nCom Clara, Davi, Vó Nena e o Urso Bento.\n\n#historinhainfantil #encantodacrianca #historiaparacrianca",
+   "tags": "historinha infantil, história para criança, história para dormir, contar a verdade, urso de pelúcia, conserto de brinquedos, vovó conta história, irmãos, desenho infantil, encanto da criança, educação infantil",
+   "conteudo_para_criancas": true
+  },
+  {
+   "tipo": "video",
+   "titulo": "Põe na Cesta! 🧺 Música para Contar até 5 na Feira | Encanto da criança",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/poe-na-cesta.mp4",
+   "tamanho_bytes": 32672080,
+   "duracao_segundos": 89,
+   "resolucao": "1920x1080",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/poe-na-cesta-capa.jpg",
+   "descricao": "Um mamão, duas mangas, três cajus, quatro limões e cinco pitangas! Vá à feira com a Vó Nena, a Clara e o Davi e conte até cinco brincando.\n\nGestos: as duas mãos põem na cesta, os dedos contam, e no limão vale fazer careta!\n\nRefrão:\nPõe na cesta: põe, põe, põe!\nCom cuidado pra não cair!\nPõe na cesta: um, dois, três!\nConta comigo outra vez!\n\nLetra, melodia e arranjo originais do Encanto da criança.\n\n#musicainfantil #contarate5 #encantodacrianca",
+   "tags": "música infantil, contar até 5, números para crianças, frutas brasileiras, feira, música com gestos, mamão, manga, caju, pitanga, educação infantil, encanto da criança",
+   "conteudo_para_criancas": true
+  },
+  {
+   "tipo": "short",
+   "titulo": "O truque da espuma 🫧 Lavar as mãos em 4 passos #shorts",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/o-truque-da-espuma.mp4",
+   "tamanho_bytes": 16573821,
+   "duracao_segundos": 42,
+   "resolucao": "1080x1920",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/o-truque-da-espuma-capa.jpg",
+   "descricao": "Palma com palma, por cima, entre os dedos e o dedão! Aprenda com a Vó Nena e o Davi antes do lanche. #shorts #lavarasmaos #encantodacrianca",
+   "tags": "lavar as mãos, higiene infantil, hora do lanche, educação infantil, shorts infantil",
+   "conteudo_para_criancas": true
+  },
+  {
+   "tipo": "short",
+   "titulo": "Ele provou o limão... olha a careta! 🍋 #shorts",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/careta-de-limao.mp4",
+   "tamanho_bytes": 22406860,
+   "duracao_segundos": 37,
+   "resolucao": "1080x1920",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/careta-de-limao-capa.jpg",
+   "descricao": "Quatro limões bem azedinhos: faz careta, Davizinho! Corte da música “Põe na Cesta!”. #shorts #musicainfantil #encantodacrianca",
+   "tags": "careta, limão, música infantil, contar até 4, contar até 5, frutas, shorts infantil",
+   "conteudo_para_criancas": true
+  }
+ ]
+}

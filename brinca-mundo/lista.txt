@@ -1,0 +1,24 @@
+CANAL: Brinca mundo
+1 vídeo e 1 short
+Foto de perfil: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/brinca-mundo-foto-de-perfil.png
+Capa do canal: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/brinca-mundo-capa.jpg
+
+---
+Tipo: vídeo
+Título: Bom Dia, Mundo! | Música para aprender a dizer oi em 8 países
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/11-bom-dia-mundo.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/11-bom-dia-mundo-capa.jpg
+Descrição:
+Ciao, konnichiwa, bonjour, jambo, hola, namastê, hello e oi! Abra a mala e cante com o Giro, a Rodinha e a Zuni.
+Tags: música infantil, bom dia, dizer oi em outras línguas, educativo, música animada, Brinca mundo
+Conteúdo para crianças: sim
+
+---
+Tipo: short
+Título: A torre que tinha coceira #shorts
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s1-a-torre-que-tinha-coceira.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s1-a-torre-que-tinha-coceira-capa.jpg
+Descrição:
+A torre de Paris não para de rir: tem alguma coisa fazendo cosquinha lá no alto! Quem alcança? Palavra nova: merci.
+Tags: short infantil, Paris, girafa, historinha curta, aprender francês, Brinca mundo
+Conteúdo para crianças: sim

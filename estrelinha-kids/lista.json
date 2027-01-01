@@ -1,0 +1,142 @@
+{
+ "canal": "Estrelinha Kids",
+ "pagina": "https://github.com/itacardioads-maker/canais-kids-videos/tree/main/estrelinha-kids",
+ "foto_de_perfil": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/estrelinha-kids-foto-de-perfil.png",
+ "capa_do_canal": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/estrelinha-kids-capa.jpg",
+ "videos": 2,
+ "shorts": 9,
+ "itens": [
+  {
+   "tipo": "video",
+   "titulo": "Lumi e o farol que esqueceu de piscar | Historinha para dormir",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/01-lumi-e-o-farol-que-esqueceu-de-piscar.mp4",
+   "tamanho_bytes": 81780360,
+   "duracao_segundos": 246,
+   "resolucao": "1920x1080",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/01-lumi-e-o-farol-que-esqueceu-de-piscar-capa.jpg",
+   "descricao": "O farol ficou nervoso com o vento e esqueceu como se pisca. Quem vai ajudar é o menorzinho da turma. Uma historinha sobre respirar com calma e descobrir que ajuda pequena também é enorme.",
+   "tags": "historinha para dormir, história infantil, respiração para crianças, vaga-lume, farol, estrelinha kids",
+   "conteudo_para_criancas": true
+  },
+  {
+   "tipo": "video",
+   "titulo": "Uma estrela, pim! | Música infantil para contar",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/02-uma-estrela-pim.mp4",
+   "tamanho_bytes": 71377151,
+   "duracao_segundos": 126,
+   "resolucao": "1920x1080",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/02-uma-estrela-pim-capa.jpg",
+   "descricao": "Um, dois, três... pim! Conte as estrelas com a Lumi, com a letra na tela. Tem um pedaço só para a criança cantar.",
+   "tags": "música infantil, contar até 5, números para crianças, música para dormir, estrelinha kids",
+   "conteudo_para_criancas": true
+  },
+  {
+   "tipo": "short",
+   "titulo": "Por que o vaga-lume pisca?",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/01-por-que-o-vaga-lume-pisca.mp4",
+   "tamanho_bytes": 9019494,
+   "duracao_segundos": 34,
+   "resolucao": "1080x1920",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/01-por-que-o-vaga-lume-pisca-capa.jpg",
+   "descricao": "É o jeito dele de conversar! E a luz dele nem queima. Curiosidade da noite com a Lumi e o Pisca.",
+   "tags": "vaga-lume, curiosidades para crianças, natureza, estrelinha kids, shorts",
+   "conteudo_para_criancas": true
+  },
+  {
+   "tipo": "short",
+   "titulo": "Que barulhinho é esse?",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/02-que-barulhinho-e-esse.mp4",
+   "tamanho_bytes": 7543020,
+   "duracao_segundos": 37,
+   "resolucao": "1080x1920",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/02-que-barulhinho-e-esse-capa.jpg",
+   "descricao": "Fecha os olhos e adivinha: três sons da noite, e o último está bem pertinho de você.",
+   "tags": "sons da noite, adivinha, hora de dormir, estrelinha kids, shorts",
+   "conteudo_para_criancas": true
+  },
+  {
+   "tipo": "short",
+   "titulo": "Respira com a Lumi",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/03-respira-com-a-lumi.mp4",
+   "tamanho_bytes": 14158739,
+   "duracao_segundos": 47,
+   "resolucao": "1080x1920",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/03-respira-com-a-lumi-capa.jpg",
+   "descricao": "Quando a estrela cresce, puxa o ar. Quando ela encolhe, solta. Três respirações para acalmar antes de dormir.",
+   "tags": "respiração para crianças, acalmar criança, hora de dormir, estrelinha kids, shorts",
+   "conteudo_para_criancas": true
+  },
+  {
+   "tipo": "short",
+   "titulo": "A estrela mais perguntadeira",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/04-a-estrela-mais-perguntadeira.mp4",
+   "tamanho_bytes": 6162118,
+   "duracao_segundos": 31,
+   "resolucao": "1080x1920",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/04-a-estrela-mais-perguntadeira-capa.jpg",
+   "descricao": "Por que o mar faz chuá? Por que a lua tem buraquinho? Conheça a Lumi e o Pisca.",
+   "tags": "historinha infantil, lumi e pisca, estrelinha kids, shorts",
+   "conteudo_para_criancas": true
+  },
+  {
+   "tipo": "short",
+   "titulo": "Não é com força, é com calma",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/05-nao-e-com-forca-e-com-calma.mp4",
+   "tamanho_bytes": 6751714,
+   "duracao_segundos": 29,
+   "resolucao": "1080x1920",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/05-nao-e-com-forca-e-com-calma-capa.jpg",
+   "descricao": "O Pisca mostra como acende a lanterninha dele: puxa o ar, solta o ar.",
+   "tags": "calma, respiração para crianças, vaga-lume, estrelinha kids, shorts",
+   "conteudo_para_criancas": true
+  },
+  {
+   "tipo": "short",
+   "titulo": "Pequeno no tamanho, enorme na ajuda",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/06-pequeno-no-tamanho.mp4",
+   "tamanho_bytes": 6195991,
+   "duracao_segundos": 27,
+   "resolucao": "1080x1920",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/06-pequeno-no-tamanho-capa.jpg",
+   "descricao": "A Dona Marola chegou em casa e trouxe três conchas. A do Pisca é a mais brilhante.",
+   "tags": "autoestima infantil, amizade, historinha, estrelinha kids, shorts",
+   "conteudo_para_criancas": true
+  },
+  {
+   "tipo": "short",
+   "titulo": "Respira com o farol",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/07-respira-com-o-farol.mp4",
+   "tamanho_bytes": 8131144,
+   "duracao_segundos": 38,
+   "resolucao": "1080x1920",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/07-respira-com-o-farol-capa.jpg",
+   "descricao": "Puxa o ar e acende. Solta o ar e descansa. Vem ajudar o farol a lembrar.",
+   "tags": "respiração para crianças, farol, acalmar, estrelinha kids, shorts",
+   "conteudo_para_criancas": true
+  },
+  {
+   "tipo": "short",
+   "titulo": "Uma estrela, pim!",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/08-uma-estrela-pim.mp4",
+   "tamanho_bytes": 7097987,
+   "duracao_segundos": 30,
+   "resolucao": "1080x1920",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/08-uma-estrela-pim-capa.jpg",
+   "descricao": "Cante e conte com a Lumi: uma, duas, três estrelas!",
+   "tags": "música infantil, contar, números, estrelinha kids, shorts",
+   "conteudo_para_criancas": true
+  },
+  {
+   "tipo": "short",
+   "titulo": "Agora só você! Conta bem alto!",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/09-agora-so-voce.mp4",
+   "tamanho_bytes": 10456375,
+   "duracao_segundos": 33,
+   "resolucao": "1080x1920",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/09-agora-so-voce-capa.jpg",
+   "descricao": "A Lumi faz silêncio e quem canta é a criança. Depois, todo mundo junto.",
+   "tags": "karaokê infantil, contar, música infantil, estrelinha kids, shorts",
+   "conteudo_para_criancas": true
+  }
+ ]
+}

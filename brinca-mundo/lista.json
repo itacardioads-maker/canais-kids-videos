@@ -1,0 +1,34 @@
+{
+ "canal": "Brinca mundo",
+ "pagina": "https://github.com/itacardioads-maker/canais-kids-videos/tree/main/brinca-mundo",
+ "foto_de_perfil": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/brinca-mundo-foto-de-perfil.png",
+ "capa_do_canal": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/brinca-mundo-capa.jpg",
+ "videos": 1,
+ "shorts": 1,
+ "itens": [
+  {
+   "tipo": "video",
+   "titulo": "Bom Dia, Mundo! | Música para aprender a dizer oi em 8 países",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/11-bom-dia-mundo.mp4",
+   "tamanho_bytes": 59423503,
+   "duracao_segundos": 95,
+   "resolucao": "1920x1080",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/11-bom-dia-mundo-capa.jpg",
+   "descricao": "Ciao, konnichiwa, bonjour, jambo, hola, namastê, hello e oi! Abra a mala e cante com o Giro, a Rodinha e a Zuni.",
+   "tags": "música infantil, bom dia, dizer oi em outras línguas, educativo, música animada, Brinca mundo",
+   "conteudo_para_criancas": true
+  },
+  {
+   "tipo": "short",
+   "titulo": "A torre que tinha coceira #shorts",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s1-a-torre-que-tinha-coceira.mp4",
+   "tamanho_bytes": 17943430,
+   "duracao_segundos": 35,
+   "resolucao": "1080x1920",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s1-a-torre-que-tinha-coceira-capa.jpg",
+   "descricao": "A torre de Paris não para de rir: tem alguma coisa fazendo cosquinha lá no alto! Quem alcança? Palavra nova: merci.",
+   "tags": "short infantil, Paris, girafa, historinha curta, aprender francês, Brinca mundo",
+   "conteudo_para_criancas": true
+  }
+ ]
+}
