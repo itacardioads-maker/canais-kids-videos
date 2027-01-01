@@ -16,6 +16,8 @@ A mesma lista em texto: https://raw.githubusercontent.com/itacardioads-maker/can
 
 Tipo: vídeo, 1 min 35 s, 1920x1080, 59 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/11-bom-dia-mundo.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/11-bom-dia-mundo-capa.jpg
@@ -45,6 +47,8 @@ Conteúdo para crianças: sim
 ### A torre que tinha coceira #shorts
 
 Tipo: short, 35 s, 1080x1920, 18 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s1-a-torre-que-tinha-coceira.mp4
 

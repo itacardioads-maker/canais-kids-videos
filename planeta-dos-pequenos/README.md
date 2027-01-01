@@ -16,6 +16,8 @@ A mesma lista em texto: https://raw.githubusercontent.com/itacardioads-maker/can
 
 Tipo: vídeo, 3 min 29 s, 1920x1080, 31 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/01-o-rio-que-esqueceu-o-caminho.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/01-o-rio-que-esqueceu-o-caminho-capa.jpg
@@ -49,6 +51,8 @@ Conteúdo para crianças: sim
 ### Fundo, Fundo, Fundo 🐙 Música Infantil do Fundo do Mar | Planeta dos Pequenos
 
 Tipo: vídeo, 2 min 10 s, 1920x1080, 31 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/02-musica-fundo-fundo-fundo.mp4
 
@@ -97,6 +101,8 @@ Conteúdo para crianças: sim
 ### O Deserto Acorda de Noite 🌙 Música Infantil dos Bichos do Deserto | Planeta dos Pequenos
 
 Tipo: vídeo, 2 min 10 s, 1920x1080, 31 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/04-musica-o-deserto-acorda-de-noite.mp4
 
@@ -161,6 +167,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 29 s, 1080x1920, 19 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/short-01-por-que-o-flamingo-e-cor-de-rosa.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/short-01-por-que-o-flamingo-e-cor-de-rosa-capa.jpg
@@ -190,6 +198,8 @@ Conteúdo para crianças: sim
 ### Conte as folhas comigo! 🍂 1, 2, 3, 4, 5 #shorts
 
 Tipo: short, 27 s, 1080x1920, 17 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/short-02-conte-as-folhas-comigo.mp4
 
@@ -221,6 +231,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 21 s, 1080x1920, 14 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/short-03-por-que-o-rio-desce.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/short-03-por-que-o-rio-desce-capa.jpg
@@ -250,6 +262,8 @@ Conteúdo para crianças: sim
 ### Passo, passo, pulinho! Que som é esse? 👂 #shorts
 
 Tipo: short, 20 s, 1080x1920, 11 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/short-04-passo-passo-pulinho.mp4
 
@@ -281,6 +295,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 32 s, 1080x1920, 22 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/short-05-vem-mergulhar.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/short-05-vem-mergulhar-capa.jpg
@@ -310,6 +326,8 @@ Conteúdo para crianças: sim
 ### Quantos bichos tem no fundo do mar? 🐙 #shorts
 
 Tipo: short, 28 s, 1080x1920, 20 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/short-06-quantos-bichos-tem-no-fundo.mp4
 
@@ -341,6 +359,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 26 s, 1080x1920, 16 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/short-07-acorda-raposinha.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/short-07-acorda-raposinha-capa.jpg
@@ -370,6 +390,8 @@ Conteúdo para crianças: sim
 ### Dorme... ou ACORDA? 😴 Brinque junto! #shorts
 
 Tipo: short, 18 s, 1080x1920, 11 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/short-08-dorme-ou-acorda.mp4
 

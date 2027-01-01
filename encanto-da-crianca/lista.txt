@@ -1,10 +1,11 @@
 CANAL: Encanto da criança
-2 vídeos e 2 shorts
+4 vídeos e 10 shorts
 Foto de perfil: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/encanto-da-crianca-foto-de-perfil.png
 Capa do canal: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/encanto-da-crianca-capa.jpg
 
 ---
 Tipo: vídeo
+Adicionado em: 01/01/2027 às 16:10
 Título: O Riso do Urso Bento 🧸 Historinha Infantil sobre Contar a Verdade | Encanto da criança
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/o-riso-do-urso-bento.mp4
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/o-riso-do-urso-bento-capa.jpg
@@ -23,6 +24,7 @@ Conteúdo para crianças: sim
 
 ---
 Tipo: vídeo
+Adicionado em: 01/01/2027 às 16:10
 Título: Põe na Cesta! 🧺 Música para Contar até 5 na Feira | Encanto da criança
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/poe-na-cesta.mp4
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/poe-na-cesta-capa.jpg
@@ -44,7 +46,42 @@ Tags: música infantil, contar até 5, números para crianças, frutas brasileir
 Conteúdo para crianças: sim
 
 ---
+Tipo: vídeo
+Adicionado em: 01/01/2027 às 16:42
+Título: Cadê o Meu Par? 🧦 Música das Meias para Achar o Par e Aprender as Cores | Encanto da criança
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/cade-o-meu-par.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/cade-o-meu-par-capa.jpg
+Descrição:
+Na lavanderia da Vó Nena, as meias se perderam! Qual combina com qual?
+
+Azul, vermelha, verde e amarela: procure junto com a Clara e o Davi, junte os pares e descubra o que fazer com a meia que ficou sozinha.
+
+Refrão:
+Par com par, vamos guardar,
+dobra, abraça e põe no lugar!
+
+#musicainfantil #cores #encantodacrianca
+Tags: música infantil, achar o par, cores para crianças, meias, jogo de pares, arrumar a roupa, música com gestos, educação infantil, encanto da criança
+Conteúdo para crianças: sim
+
+---
+Tipo: vídeo
+Adicionado em: 01/01/2027 às 16:42
+Título: Respira, Passarinho 🐦 Música Calma para Respirar e Relaxar | Encanto da criança
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/respira-passarinho.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/respira-passarinho-capa.jpg
+Descrição:
+O Davi ficou com o coração apressado. Na rede da varanda, a Vó Nena ensina: puxa o ar e abre as asas, solta o ar e fecha as asas.
+
+Uma música bem devagar para respirar junto na hora da birra, do susto ou antes de dormir.
+
+#musicaparadormir #respiracao #encantodacrianca
+Tags: música calma infantil, respiração para crianças, acalmar criança, hora de dormir, emoções, relaxamento infantil, ninar, educação infantil, encanto da criança
+Conteúdo para crianças: sim
+
+---
 Tipo: short
+Adicionado em: 01/01/2027 às 16:10
 Título: O truque da espuma 🫧 Lavar as mãos em 4 passos #shorts
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/o-truque-da-espuma.mp4
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/o-truque-da-espuma-capa.jpg
@@ -55,10 +92,99 @@ Conteúdo para crianças: sim
 
 ---
 Tipo: short
+Adicionado em: 01/01/2027 às 16:10
 Título: Ele provou o limão... olha a careta! 🍋 #shorts
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/careta-de-limao.mp4
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/careta-de-limao-capa.jpg
 Descrição:
 Quatro limões bem azedinhos: faz careta, Davizinho! Corte da música “Põe na Cesta!”. #shorts #musicainfantil #encantodacrianca
 Tags: careta, limão, música infantil, contar até 4, contar até 5, frutas, shorts infantil
+Conteúdo para crianças: sim
+
+---
+Tipo: short
+Adicionado em: 01/01/2027 às 16:42
+Título: Põe na cesta: um, dois, três! 🧺 Faz os gestos com a gente #shorts
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/um-dois-tres-poe-na-cesta.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/um-dois-tres-poe-na-cesta-capa.jpg
+Descrição:
+Duas mãos na cesta e os dedinhos contando. Faz junto! Corte da música “Põe na Cesta!”. #shorts #musicainfantil #encantodacrianca
+Tags: música com gestos, contar até 3, dança infantil, feira, frutas, shorts infantil
+Conteúdo para crianças: sim
+
+---
+Tipo: short
+Adicionado em: 01/01/2027 às 16:42
+Título: De quem são esses pezinhos? 👣 #shorts
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/os-dois-pezinhos-da-cortina.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/os-dois-pezinhos-da-cortina-capa.jpg
+Descrição:
+O Davi se escondeu atrás da cortina, mas os pezinhos ficaram de fora. Corte da historinha “O Riso do Urso Bento”. #shorts #historinhainfantil #encantodacrianca
+Tags: historinha infantil, esconde esconde, contar a verdade, irmãos, urso de pelúcia, shorts infantil
+Conteúdo para crianças: sim
+
+---
+Tipo: short
+Adicionado em: 01/01/2027 às 16:42
+Título: O riso do urso MUDOU! 🧸😂 #shorts
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/o-riso-do-urso-mudou.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/o-riso-do-urso-mudou-capa.jpg
+Descrição:
+A Vó Nena consertou o Urso Bento, e o riso dele ficou diferente. Aperta para ouvir! Corte da historinha “O Riso do Urso Bento”. #shorts #historinhainfantil #encantodacrianca
+Tags: urso de pelúcia, risada, historinha infantil, conserto de brinquedos, shorts infantil
+Conteúdo para crianças: sim
+
+---
+Tipo: short
+Adicionado em: 01/01/2027 às 16:42
+Título: Já secou? E agora? E agora, agora? ☀️ #shorts
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/ja-secou-e-agora.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/ja-secou-e-agora-capa.jpg
+Descrição:
+A coisa mais difícil do mundo: esperar! Corte da historinha “O Riso do Urso Bento”. #shorts #historinhainfantil #encantodacrianca
+Tags: esperar, paciência para crianças, historinha infantil, nuvens, quintal, shorts infantil
+Conteúdo para crianças: sim
+
+---
+Tipo: short
+Adicionado em: 01/01/2027 às 16:42
+Título: Ele contou a verdade e olha o que a vovó fez 💛 #shorts
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/contar-a-verdade.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/contar-a-verdade-capa.jpg
+Descrição:
+Errar acontece. Contar a verdade ajuda a consertar. Corte da historinha “O Riso do Urso Bento”. #shorts #historinhainfantil #encantodacrianca
+Tags: contar a verdade, historinha infantil, vovó, emoções, shorts infantil
+Conteúdo para crianças: sim
+
+---
+Tipo: short
+Adicionado em: 01/01/2027 às 16:42
+Título: A meia ficou sem par... e virou outra coisa! 🧦 #shorts
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/a-meia-sem-par.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/a-meia-sem-par-capa.jpg
+Descrição:
+O que dá para fazer com uma meia que ficou sozinha? A Clara descobriu! Corte da música “Cadê o Meu Par?”. #shorts #musicainfantil #encantodacrianca
+Tags: meia, fantoche de meia, criatividade, música infantil, shorts infantil
+Conteúdo para crianças: sim
+
+---
+Tipo: short
+Adicionado em: 01/01/2027 às 16:42
+Título: Cadê o par da meia AMARELA? 💛 Ache antes do fim #shorts
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/cade-o-par-da-meia-amarela.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/cade-o-par-da-meia-amarela-capa.jpg
+Descrição:
+Olho no varal! Ache o par da meia amarela de bolinha. Corte da música “Cadê o Meu Par?”. #shorts #cores #encantodacrianca
+Tags: achar o par, cores, amarelo, jogo para crianças, shorts infantil
+Conteúdo para crianças: sim
+
+---
+Tipo: short
+Adicionado em: 01/01/2027 às 16:42
+Título: Respira comigo: abre as asas, fecha as asas 🐦 #shorts
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/respira-comigo.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/respira-comigo-capa.jpg
+Descrição:
+Uma respiração de passarinho para acalmar o coração apressado. Corte da música “Respira, Passarinho”. #shorts #respiracao #encantodacrianca
+Tags: respiração, acalmar criança, relaxamento, música calma, shorts infantil
 Conteúdo para crianças: sim

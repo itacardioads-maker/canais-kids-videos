@@ -16,6 +16,8 @@ A mesma lista em texto: https://raw.githubusercontent.com/itacardioads-maker/can
 
 Tipo: vídeo, 3 min 51 s, 1920x1080, 82 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/o-dia-em-que-o-solzinho-dormiu-demais.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/o-dia-em-que-o-solzinho-dormiu-demais-capa.jpg
@@ -50,6 +52,8 @@ Conteúdo para crianças: sim
 
 Tipo: vídeo, 2 min 35 s, 1920x1080, 82 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/de-ladinho-a-danca-do-belisco.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/de-ladinho-a-danca-do-belisco-capa.jpg
@@ -83,6 +87,8 @@ Conteúdo para crianças: sim
 ### Gira, Girassol 🌻 Música Infantil com Movimentos | Solzinho Kids
 
 Tipo: vídeo, 2 min 7 s, 1920x1080, 82 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/gira-girassol.mp4
 
@@ -137,6 +143,8 @@ Conteúdo para crianças: sim
 
 Tipo: vídeo, 3 min 36 s, 1920x1080, 82 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/a-manga-que-nao-queria-cair.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/a-manga-que-nao-queria-cair-capa.jpg
@@ -175,6 +183,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 35 s, 1080x1920, 14 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/que-sombra-e-essa.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/que-sombra-e-essa-capa.jpg
@@ -202,6 +212,8 @@ Conteúdo para crianças: sim
 ### Tum, tum, tá! Bate palma com o Belisco 👏 #shorts
 
 Tipo: short, 42 s, 1080x1920, 23 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/bate-palma-tum-tum-ta.mp4
 
@@ -231,6 +243,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 38 s, 1080x1920, 27 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/de-ladinho-direita-ou-esquerda.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/de-ladinho-direita-ou-esquerda-capa.jpg
@@ -258,6 +272,8 @@ Conteúdo para crianças: sim
 ### Um, dois, três, BOM DIA! ☀️ #shorts
 
 Tipo: short, 30 s, 1080x1920, 24 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/um-dois-tres-bom-dia.mp4
 
@@ -287,6 +303,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 39 s, 1080x1920, 30 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/bem-baixinho-ou-grandao.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/bem-baixinho-ou-grandao-capa.jpg
@@ -314,6 +332,8 @@ Conteúdo para crianças: sim
 ### Gira a mão e gira o pé! 🌻 #shorts
 
 Tipo: short, 23 s, 1080x1920, 34 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/gira-a-mao-e-gira-o-pe.mp4
 
@@ -343,6 +363,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 34 s, 1080x1920, 74 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/gira-cada-vez-mais-rapido.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/gira-cada-vez-mais-rapido-capa.jpg
@@ -370,6 +392,8 @@ Conteúdo para crianças: sim
 ### Shhh... o girassol dormiu 🌙🌻 #shorts
 
 Tipo: short, 20 s, 1080x1920, 18 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/o-girassol-dormiu.mp4
 
@@ -399,6 +423,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 38 s, 1080x1920, 23 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/psiu-solzinho-acorda.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/psiu-solzinho-acorda-capa.jpg
@@ -427,6 +453,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 20 s, 1080x1920, 17 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/caranguejo-nao-anda-pra-frente.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/caranguejo-nao-anda-pra-frente-capa.jpg
@@ -454,6 +482,8 @@ Conteúdo para crianças: sim
 ### O que é AMARELO na sua casa? 💛 Desafio do Belisco #shorts
 
 Tipo: short, 29 s, 1080x1920, 21 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/o-que-e-amarelo-na-sua-casa.mp4
 

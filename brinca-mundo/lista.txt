@@ -5,6 +5,7 @@ Capa do canal: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-
 
 ---
 Tipo: vídeo
+Adicionado em: 01/01/2027 às 16:10
 Título: Bom Dia, Mundo! | Música para aprender a dizer oi em 8 países
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/11-bom-dia-mundo.mp4
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/11-bom-dia-mundo-capa.jpg
@@ -15,6 +16,7 @@ Conteúdo para crianças: sim
 
 ---
 Tipo: short
+Adicionado em: 01/01/2027 às 16:10
 Título: A torre que tinha coceira #shorts
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s1-a-torre-que-tinha-coceira.mp4
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s1-a-torre-que-tinha-coceira-capa.jpg

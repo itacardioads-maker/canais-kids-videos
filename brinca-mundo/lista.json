@@ -8,6 +8,7 @@
  "itens": [
   {
    "tipo": "video",
+   "adicionado_em": "2027-01-01T16:10:00-03:00",
    "titulo": "Bom Dia, Mundo! | Música para aprender a dizer oi em 8 países",
    "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/11-bom-dia-mundo.mp4",
    "tamanho_bytes": 59423503,
@@ -20,6 +21,7 @@
   },
   {
    "tipo": "short",
+   "adicionado_em": "2027-01-01T16:10:00-03:00",
    "titulo": "A torre que tinha coceira #shorts",
    "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s1-a-torre-que-tinha-coceira.mp4",
    "tamanho_bytes": 17943430,

@@ -16,6 +16,8 @@ A mesma lista em texto: https://raw.githubusercontent.com/itacardioads-maker/can
 
 Tipo: vídeo, 3 min 32 s, 1920x1080, 82 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/psiu-o-caracol-esta-no-filme.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/psiu-o-caracol-esta-no-filme-capa.jpg
@@ -43,6 +45,8 @@ Conteúdo para crianças: sim
 ### A Fila Andou! | Música Infantil | Pipoca Kids
 
 Tipo: vídeo, 2 min 9 s, 1920x1080, 82 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/a-fila-andou.mp4
 
@@ -72,6 +76,8 @@ Conteúdo para crianças: sim
 
 Tipo: vídeo, 1 min 47 s, 1920x1080, 83 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/bolha-bolhinha.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/bolha-bolhinha-capa.jpg
@@ -99,6 +105,8 @@ Conteúdo para crianças: sim
 ### Aperta o Cinto! | Música Infantil de Trânsito | Pipoca Kids
 
 Tipo: vídeo, 1 min 44 s, 1920x1080, 81 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/aperta-o-cinto.mp4
 
@@ -130,6 +138,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 30 s, 1080x1920, 36 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/por-que-a-pipoca-estoura.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/por-que-a-pipoca-estoura-capa.jpg
@@ -157,6 +167,8 @@ Conteúdo para crianças: sim
 ### Será que você fica parado até o DEZ?
 
 Tipo: short, 33 s, 1080x1920, 37 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/fica-parado-ate-o-dez.mp4
 
@@ -186,6 +198,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 17 s, 1080x1920, 17 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/um-passinho-pra-frente.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/um-passinho-pra-frente-capa.jpg
@@ -213,6 +227,8 @@ Conteúdo para crianças: sim
 ### Caiu? A gente ajuda!
 
 Tipo: short, 20 s, 1080x1920, 26 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/caiu-a-gente-ajuda.mp4
 
@@ -242,6 +258,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 34 s, 1080x1920, 21 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/onde-fica-o-botao-de-volume.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/onde-fica-o-botao-de-volume-capa.jpg
@@ -269,6 +287,8 @@ Conteúdo para crianças: sim
 ### Como acordar um caracol?
 
 Tipo: short, 23 s, 1080x1920, 19 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/como-acordar-um-caracol.mp4
 
@@ -298,6 +318,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 18 s, 1080x1920, 12 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/o-caracol-levou-um-susto.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/o-caracol-levou-um-susto-capa.jpg
@@ -325,6 +347,8 @@ Conteúdo para crianças: sim
 ### Lave a mão com a gente!
 
 Tipo: short, 19 s, 1080x1920, 33 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/lave-a-mao-com-a-gente.mp4
 
@@ -354,6 +378,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 10 s, 1080x1920, 16 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/pra-que-serve-o-sabao.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/pra-que-serve-o-sabao-capa.jpg
@@ -381,6 +407,8 @@ Conteúdo para crianças: sim
 ### Dança da bolhinha!
 
 Tipo: short, 15 s, 1080x1920, 23 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/danca-da-bolhinha.mp4
 
@@ -410,6 +438,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 14 s, 1080x1920, 14 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/faz-clique-com-a-gente.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/faz-clique-com-a-gente-capa.jpg
@@ -437,6 +467,8 @@ Conteúdo para crianças: sim
 ### Vermelho ou verde?
 
 Tipo: short, 18 s, 1080x1920, 14 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/vermelho-ou-verde.mp4
 
@@ -466,6 +498,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 22 s, 1080x1920, 20 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/bora-passear.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/bora-passear-capa.jpg
@@ -494,6 +528,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 12 s, 1080x1920, 14 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/palavrinhas-que-abrem-portas.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/palavrinhas-que-abrem-portas-capa.jpg
@@ -521,6 +557,8 @@ Conteúdo para crianças: sim
 ### A pipoca mais barulhenta do Brasil
 
 Tipo: short, 28 s, 1080x1920, 21 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/a-pipoca-mais-barulhenta.mp4
 

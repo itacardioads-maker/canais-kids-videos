@@ -16,6 +16,8 @@ A mesma lista em texto: https://raw.githubusercontent.com/itacardioads-maker/can
 
 Tipo: vídeo, 3 min 9 s, 1920x1080, 69 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/historia-a-carta-sem-nome.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/historia-a-carta-sem-nome-capa.jpg
@@ -45,6 +47,8 @@ Conteúdo para crianças: sim
 ### Amassa a massa 🍞 | Música infantil com letra | Vila da Alegria
 
 Tipo: vídeo, 2 min 12 s, 1920x1080, 57 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/musica-amassa-a-massa.mp4
 
@@ -78,6 +82,8 @@ Conteúdo para crianças: sim
 
 Tipo: vídeo, 1 min 54 s, 1920x1080, 51 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/musica-be-a-ba-da-filo.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/musica-be-a-ba-da-filo-capa.jpg
@@ -110,6 +116,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 41 s, 1080x1920, 11 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/short-o-que-essa-bolinha-vai-virar.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/short-o-que-essa-bolinha-vai-virar-capa.jpg
@@ -137,6 +145,8 @@ Conteúdo para crianças: sim
 ### De quem é essa carta? 💌 #shorts
 
 Tipo: short, 28 s, 1080x1920, 8 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/short-carta-so-com-um-desenho.mp4
 
@@ -166,6 +176,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 25 s, 1080x1920, 6 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/short-a-primeira-pista.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/short-a-primeira-pista-capa.jpg
@@ -193,6 +205,8 @@ Conteúdo para crianças: sim
 ### Pra quem é essa carta? 🥹 #shorts
 
 Tipo: short, 32 s, 1080x1920, 8 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/short-para-o-amigo-que-nunca-recebe-carta.mp4
 
@@ -222,6 +236,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 16 s, 1080x1920, 6 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/short-amassa-a-massa.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/short-amassa-a-massa-capa.jpg
@@ -249,6 +265,8 @@ Conteúdo para crianças: sim
 ### Como se faz pão? 🍞 #shorts
 
 Tipo: short, 35 s, 1080x1920, 12 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/short-trigo-agua-sal-e-fermento.mp4
 
@@ -278,6 +296,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 44 s, 1080x1920, 15 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/short-psiu-a-massa-esta-dormindo.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/short-psiu-a-massa-esta-dormindo-capa.jpg
@@ -305,6 +325,8 @@ Conteúdo para crianças: sim
 ### A de abelha, E de escola! 🐝 #shorts
 
 Tipo: short, 29 s, 1080x1920, 11 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/short-a-de-abelha.mp4
 
@@ -334,6 +356,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 30 s, 1080x1920, 13 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/short-be-com-a-da-ba.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/short-be-com-a-da-ba-capa.jpg
@@ -361,6 +385,8 @@ Conteúdo para crianças: sim
 ### Agora é a sua vez de cantar! 🎤 #shorts
 
 Tipo: short, 35 s, 1080x1920, 15 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/short-cante-com-a-filo.mp4
 

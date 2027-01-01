@@ -1,6 +1,6 @@
 # Pula pula Kids
 
-3 vídeos e 9 shorts, prontos para publicar no YouTube. Conteúdo para crianças: sim, em todos.
+6 vídeos e 11 shorts, prontos para publicar no YouTube. Conteúdo para crianças: sim, em todos.
 
 Foto de perfil: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/pula-pula-kids-foto-de-perfil.png
 
@@ -15,6 +15,8 @@ A mesma lista em texto: https://raw.githubusercontent.com/itacardioads-maker/can
 ### O castelo que murchou | Historinha do Pula pula Kids
 
 Tipo: vídeo, 3 min 43 s, 1920x1080, 82 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/01-o-castelo-que-murchou.mp4
 
@@ -44,6 +46,8 @@ Conteúdo para crianças: sim
 
 Tipo: vídeo, 1 min 54 s, 1920x1080, 95 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/02-tum-ploc-pim-musica.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/02-tum-ploc-pim-musica-capa.jpg
@@ -72,6 +76,8 @@ Conteúdo para crianças: sim
 
 Tipo: vídeo, 2 min 1 s, 1920x1080, 82 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/03-congela-e-derrete.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/03-congela-e-derrete-capa.jpg
@@ -96,11 +102,103 @@ pula pula kids, dança da estátua, congela, música para dançar, brincadeira i
 
 Conteúdo para crianças: sim
 
+### Pula o número! | Conta de 1 a 10 pulando amarelinha
+
+Tipo: vídeo, 1 min 27 s, 1920x1080, 73 MB
+
+Adicionado em: 01/01/2027 às 16:42
+
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/04-pula-o-numero.mp4
+
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/04-pula-o-numero-capa.jpg
+
+Título:
+
+```text
+Pula o número! | Conta de 1 a 10 pulando amarelinha
+```
+
+Descrição:
+
+```text
+Um, dois, três, pula! O Tum, o Ploc e a Pim contam de 1 a 10 numa amarelinha gigante, depois de trás para frente e bem rapidão. No final, quem conta é você! #pulapulakids #desenhoinfantil
+```
+
+Tags:
+
+```text
+pula pula kids, aprender a contar, números de 1 a 10, amarelinha, contar de trás para frente, música infantil educativa
+```
+
+Conteúdo para crianças: sim
+
+### Sopra, balão | Respiração para acalmar crianças
+
+Tipo: vídeo, 1 min 48 s, 1920x1080, 54 MB
+
+Adicionado em: 01/01/2027 às 16:42
+
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/05-sopra-balao.mp4
+
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/05-sopra-balao-capa.jpg
+
+Título:
+
+```text
+Sopra, balão | Respiração para acalmar crianças
+```
+
+Descrição:
+
+```text
+Puxa o ar... e solta, bem devagar. A cada respiração, o balão da turma cresce mais um pouquinho, até voar lá no alto. Uma pausa calma para quando a raiva ou a tristeza apertam. #pulapulakids #desenhoinfantil
+```
+
+Tags:
+
+```text
+pula pula kids, respiração para crianças, acalmar criança, emoções, calma, música calma infantil, balão
+```
+
+Conteúdo para crianças: sim
+
+### Lava, lava, bolha! | Como lavar as mãos em 20 segundos
+
+Tipo: vídeo, 1 min 23 s, 1920x1080, 73 MB
+
+Adicionado em: 01/01/2027 às 16:42
+
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/06-lava-lava-bolha.mp4
+
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/06-lava-lava-bolha-capa.jpg
+
+Título:
+
+```text
+Lava, lava, bolha! | Como lavar as mãos em 20 segundos
+```
+
+Descrição:
+
+```text
+Palma com palma, as costas, entre os dedos, o dedão e as unhas! Conte até dez duas vezes com a turma: são vinte segundos, o tempo certo para deixar as mãos limpinhas. #pulapulakids #desenhoinfantil
+```
+
+Tags:
+
+```text
+pula pula kids, lavar as mãos, higiene infantil, como lavar as mãos, hora do banho, bolhas de sabão, música educativa
+```
+
+Conteúdo para crianças: sim
+
 ## Shorts
 
 ### O maior respingo
 
 Tipo: short, 35 s, 1080x1920, 20 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/01-o-maior-respingo.mp4
 
@@ -130,6 +228,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 25 s, 1080x1920, 20 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/02-trava-lingua-do-sapo.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/02-trava-lingua-do-sapo-capa.jpg
@@ -157,6 +257,8 @@ Conteúdo para crianças: sim
 ### Conta até 10!
 
 Tipo: short, 22 s, 1080x1920, 16 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/03-conta-ate-10.mp4
 
@@ -186,6 +288,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 28 s, 1080x1920, 22 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/04-danca-com-a-gente.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/04-danca-com-a-gente-capa.jpg
@@ -213,6 +317,8 @@ Conteúdo para crianças: sim
 ### Brincadeira da estátua!
 
 Tipo: short, 34 s, 1080x1920, 20 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/05-brincadeira-da-estatua.mp4
 
@@ -242,6 +348,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 22 s, 1080x1920, 14 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/06-torta-de-que.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/06-torta-de-que-capa.jpg
@@ -269,6 +377,8 @@ Conteúdo para crianças: sim
 ### Que barulho é esse?
 
 Tipo: short, 13 s, 1080x1920, 8 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/07-que-barulho-e-esse.mp4
 
@@ -298,6 +408,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 14 s, 1080x1920, 8 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/08-respira-com-a-gente.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/08-respira-com-a-gente-capa.jpg
@@ -326,6 +438,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 30 s, 1080x1920, 20 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/09-quem-fica-congelado.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/09-quem-fica-congelado-capa.jpg
@@ -346,6 +460,66 @@ Tags:
 
 ```text
 pula pula kids, dança da estátua, congela, sorvete, brincadeira infantil, shorts
+```
+
+Conteúdo para crianças: sim
+
+### Conta rapidão!
+
+Tipo: short, 16 s, 1080x1920, 15 MB
+
+Adicionado em: 01/01/2027 às 16:42
+
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/10-conta-rapidao.mp4
+
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/10-conta-rapidao-capa.jpg
+
+Título:
+
+```text
+Conta rapidão!
+```
+
+Descrição:
+
+```text
+De 1 a 10 e de 10 a 1, sem parar! Você consegue acompanhar? #pulapulakids #desenhoinfantil #shorts
+```
+
+Tags:
+
+```text
+pula pula kids, contar rápido, números, desafio infantil, shorts
+```
+
+Conteúdo para crianças: sim
+
+### Sopra o balão!
+
+Tipo: short, 38 s, 1080x1920, 13 MB
+
+Adicionado em: 01/01/2027 às 16:42
+
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/11-sopra-o-balao.mp4
+
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/11-sopra-o-balao-capa.jpg
+
+Título:
+
+```text
+Sopra o balão!
+```
+
+Descrição:
+
+```text
+Três respirações bem calmas e o balão sai voando. #pulapulakids #desenhoinfantil #shorts
+```
+
+Tags:
+
+```text
+pula pula kids, respiração para crianças, balão, calma, shorts
 ```
 
 Conteúdo para crianças: sim

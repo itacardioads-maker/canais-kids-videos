@@ -8,6 +8,7 @@
  "itens": [
   {
    "tipo": "video",
+   "adicionado_em": "2027-01-01T16:10:00-03:00",
    "titulo": "Lumi e o farol que esqueceu de piscar | Historinha para dormir",
    "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/01-lumi-e-o-farol-que-esqueceu-de-piscar.mp4",
    "tamanho_bytes": 81780360,
@@ -20,6 +21,7 @@
   },
   {
    "tipo": "video",
+   "adicionado_em": "2027-01-01T16:10:00-03:00",
    "titulo": "Uma estrela, pim! | Música infantil para contar",
    "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/02-uma-estrela-pim.mp4",
    "tamanho_bytes": 71377151,
@@ -32,6 +34,7 @@
   },
   {
    "tipo": "short",
+   "adicionado_em": "2027-01-01T16:10:00-03:00",
    "titulo": "Por que o vaga-lume pisca?",
    "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/01-por-que-o-vaga-lume-pisca.mp4",
    "tamanho_bytes": 9019494,
@@ -44,6 +47,7 @@
   },
   {
    "tipo": "short",
+   "adicionado_em": "2027-01-01T16:10:00-03:00",
    "titulo": "Que barulhinho é esse?",
    "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/02-que-barulhinho-e-esse.mp4",
    "tamanho_bytes": 7543020,
@@ -56,6 +60,7 @@
   },
   {
    "tipo": "short",
+   "adicionado_em": "2027-01-01T16:10:00-03:00",
    "titulo": "Respira com a Lumi",
    "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/03-respira-com-a-lumi.mp4",
    "tamanho_bytes": 14158739,
@@ -68,6 +73,7 @@
   },
   {
    "tipo": "short",
+   "adicionado_em": "2027-01-01T16:10:00-03:00",
    "titulo": "A estrela mais perguntadeira",
    "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/04-a-estrela-mais-perguntadeira.mp4",
    "tamanho_bytes": 6162118,
@@ -80,6 +86,7 @@
   },
   {
    "tipo": "short",
+   "adicionado_em": "2027-01-01T16:10:00-03:00",
    "titulo": "Não é com força, é com calma",
    "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/05-nao-e-com-forca-e-com-calma.mp4",
    "tamanho_bytes": 6751714,
@@ -92,6 +99,7 @@
   },
   {
    "tipo": "short",
+   "adicionado_em": "2027-01-01T16:10:00-03:00",
    "titulo": "Pequeno no tamanho, enorme na ajuda",
    "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/06-pequeno-no-tamanho.mp4",
    "tamanho_bytes": 6195991,
@@ -104,6 +112,7 @@
   },
   {
    "tipo": "short",
+   "adicionado_em": "2027-01-01T16:10:00-03:00",
    "titulo": "Respira com o farol",
    "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/07-respira-com-o-farol.mp4",
    "tamanho_bytes": 8131144,
@@ -116,6 +125,7 @@
   },
   {
    "tipo": "short",
+   "adicionado_em": "2027-01-01T16:10:00-03:00",
    "titulo": "Uma estrela, pim!",
    "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/08-uma-estrela-pim.mp4",
    "tamanho_bytes": 7097987,
@@ -128,6 +138,7 @@
   },
   {
    "tipo": "short",
+   "adicionado_em": "2027-01-01T16:10:00-03:00",
    "titulo": "Agora só você! Conta bem alto!",
    "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/09-agora-so-voce.mp4",
    "tamanho_bytes": 10456375,

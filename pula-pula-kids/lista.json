@@ -3,11 +3,12 @@
  "pagina": "https://github.com/itacardioads-maker/canais-kids-videos/tree/main/pula-pula-kids",
  "foto_de_perfil": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/pula-pula-kids-foto-de-perfil.png",
  "capa_do_canal": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/pula-pula-kids-capa.jpg",
- "videos": 3,
- "shorts": 9,
+ "videos": 6,
+ "shorts": 11,
  "itens": [
   {
    "tipo": "video",
+   "adicionado_em": "2027-01-01T16:10:00-03:00",
    "titulo": "O castelo que murchou | Historinha do Pula pula Kids",
    "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/01-o-castelo-que-murchou.mp4",
    "tamanho_bytes": 81821814,
@@ -20,6 +21,7 @@
   },
   {
    "tipo": "video",
+   "adicionado_em": "2027-01-01T16:10:00-03:00",
    "titulo": "Tum, Ploc, Pim! | Música para pular e dançar",
    "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/02-tum-ploc-pim-musica.mp4",
    "tamanho_bytes": 94552303,
@@ -32,6 +34,7 @@
   },
   {
    "tipo": "video",
+   "adicionado_em": "2027-01-01T16:10:00-03:00",
    "titulo": "Congela e derrete | Dança da estátua gelada",
    "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/03-congela-e-derrete.mp4",
    "tamanho_bytes": 82352257,
@@ -43,7 +46,47 @@
    "conteudo_para_criancas": true
   },
   {
+   "tipo": "video",
+   "adicionado_em": "2027-01-01T16:42:00-03:00",
+   "titulo": "Pula o número! | Conta de 1 a 10 pulando amarelinha",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/04-pula-o-numero.mp4",
+   "tamanho_bytes": 73102504,
+   "duracao_segundos": 87,
+   "resolucao": "1920x1080",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/04-pula-o-numero-capa.jpg",
+   "descricao": "Um, dois, três, pula! O Tum, o Ploc e a Pim contam de 1 a 10 numa amarelinha gigante, depois de trás para frente e bem rapidão. No final, quem conta é você! #pulapulakids #desenhoinfantil",
+   "tags": "pula pula kids, aprender a contar, números de 1 a 10, amarelinha, contar de trás para frente, música infantil educativa",
+   "conteudo_para_criancas": true
+  },
+  {
+   "tipo": "video",
+   "adicionado_em": "2027-01-01T16:42:00-03:00",
+   "titulo": "Sopra, balão | Respiração para acalmar crianças",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/05-sopra-balao.mp4",
+   "tamanho_bytes": 53760542,
+   "duracao_segundos": 108,
+   "resolucao": "1920x1080",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/05-sopra-balao-capa.jpg",
+   "descricao": "Puxa o ar... e solta, bem devagar. A cada respiração, o balão da turma cresce mais um pouquinho, até voar lá no alto. Uma pausa calma para quando a raiva ou a tristeza apertam. #pulapulakids #desenhoinfantil",
+   "tags": "pula pula kids, respiração para crianças, acalmar criança, emoções, calma, música calma infantil, balão",
+   "conteudo_para_criancas": true
+  },
+  {
+   "tipo": "video",
+   "adicionado_em": "2027-01-01T16:42:00-03:00",
+   "titulo": "Lava, lava, bolha! | Como lavar as mãos em 20 segundos",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/06-lava-lava-bolha.mp4",
+   "tamanho_bytes": 72541856,
+   "duracao_segundos": 83,
+   "resolucao": "1920x1080",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/06-lava-lava-bolha-capa.jpg",
+   "descricao": "Palma com palma, as costas, entre os dedos, o dedão e as unhas! Conte até dez duas vezes com a turma: são vinte segundos, o tempo certo para deixar as mãos limpinhas. #pulapulakids #desenhoinfantil",
+   "tags": "pula pula kids, lavar as mãos, higiene infantil, como lavar as mãos, hora do banho, bolhas de sabão, música educativa",
+   "conteudo_para_criancas": true
+  },
+  {
    "tipo": "short",
+   "adicionado_em": "2027-01-01T16:10:00-03:00",
    "titulo": "O maior respingo",
    "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/01-o-maior-respingo.mp4",
    "tamanho_bytes": 19533964,
@@ -56,6 +99,7 @@
   },
   {
    "tipo": "short",
+   "adicionado_em": "2027-01-01T16:10:00-03:00",
    "titulo": "Trava-língua do sapo",
    "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/02-trava-lingua-do-sapo.mp4",
    "tamanho_bytes": 20369023,
@@ -68,6 +112,7 @@
   },
   {
    "tipo": "short",
+   "adicionado_em": "2027-01-01T16:10:00-03:00",
    "titulo": "Conta até 10!",
    "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/03-conta-ate-10.mp4",
    "tamanho_bytes": 16145163,
@@ -80,6 +125,7 @@
   },
   {
    "tipo": "short",
+   "adicionado_em": "2027-01-01T16:10:00-03:00",
    "titulo": "Dança com a gente!",
    "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/04-danca-com-a-gente.mp4",
    "tamanho_bytes": 21854107,
@@ -92,6 +138,7 @@
   },
   {
    "tipo": "short",
+   "adicionado_em": "2027-01-01T16:10:00-03:00",
    "titulo": "Brincadeira da estátua!",
    "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/05-brincadeira-da-estatua.mp4",
    "tamanho_bytes": 20061728,
@@ -104,6 +151,7 @@
   },
   {
    "tipo": "short",
+   "adicionado_em": "2027-01-01T16:10:00-03:00",
    "titulo": "Torta de quê?",
    "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/06-torta-de-que.mp4",
    "tamanho_bytes": 14449996,
@@ -116,6 +164,7 @@
   },
   {
    "tipo": "short",
+   "adicionado_em": "2027-01-01T16:10:00-03:00",
    "titulo": "Que barulho é esse?",
    "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/07-que-barulho-e-esse.mp4",
    "tamanho_bytes": 8097419,
@@ -128,6 +177,7 @@
   },
   {
    "tipo": "short",
+   "adicionado_em": "2027-01-01T16:10:00-03:00",
    "titulo": "Respira com a gente!",
    "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/08-respira-com-a-gente.mp4",
    "tamanho_bytes": 7559468,
@@ -140,6 +190,7 @@
   },
   {
    "tipo": "short",
+   "adicionado_em": "2027-01-01T16:10:00-03:00",
    "titulo": "Quem fica congelado?",
    "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/09-quem-fica-congelado.mp4",
    "tamanho_bytes": 19680279,
@@ -148,6 +199,32 @@
    "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/09-quem-fica-congelado-capa.jpg",
    "descricao": "Agora é a sua vez! Dança com a turma e não se mexe quando congelar. Vale piscar? #pulapulakids #desenhoinfantil #shorts",
    "tags": "pula pula kids, dança da estátua, congela, sorvete, brincadeira infantil, shorts",
+   "conteudo_para_criancas": true
+  },
+  {
+   "tipo": "short",
+   "adicionado_em": "2027-01-01T16:42:00-03:00",
+   "titulo": "Conta rapidão!",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/10-conta-rapidao.mp4",
+   "tamanho_bytes": 15106315,
+   "duracao_segundos": 16,
+   "resolucao": "1080x1920",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/10-conta-rapidao-capa.jpg",
+   "descricao": "De 1 a 10 e de 10 a 1, sem parar! Você consegue acompanhar? #pulapulakids #desenhoinfantil #shorts",
+   "tags": "pula pula kids, contar rápido, números, desafio infantil, shorts",
+   "conteudo_para_criancas": true
+  },
+  {
+   "tipo": "short",
+   "adicionado_em": "2027-01-01T16:42:00-03:00",
+   "titulo": "Sopra o balão!",
+   "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/11-sopra-o-balao.mp4",
+   "tamanho_bytes": 13250979,
+   "duracao_segundos": 38,
+   "resolucao": "1080x1920",
+   "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/11-sopra-o-balao-capa.jpg",
+   "descricao": "Três respirações bem calmas e o balão sai voando. #pulapulakids #desenhoinfantil #shorts",
+   "tags": "pula pula kids, respiração para crianças, balão, calma, shorts",
    "conteudo_para_criancas": true
   }
  ]

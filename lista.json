@@ -1,17 +1,18 @@
 {
- "total_videos": 25,
- "total_shorts": 74,
+ "total_videos": 30,
+ "total_shorts": 84,
  "canais": [
   {
    "canal": "Pula pula Kids",
    "pagina": "https://github.com/itacardioads-maker/canais-kids-videos/tree/main/pula-pula-kids",
    "foto_de_perfil": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/pula-pula-kids-foto-de-perfil.png",
    "capa_do_canal": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/pula-pula-kids-capa.jpg",
-   "videos": 3,
-   "shorts": 9,
+   "videos": 6,
+   "shorts": 11,
    "itens": [
     {
      "tipo": "video",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "O castelo que murchou | Historinha do Pula pula Kids",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/01-o-castelo-que-murchou.mp4",
      "tamanho_bytes": 81821814,
@@ -24,6 +25,7 @@
     },
     {
      "tipo": "video",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Tum, Ploc, Pim! | Música para pular e dançar",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/02-tum-ploc-pim-musica.mp4",
      "tamanho_bytes": 94552303,
@@ -36,6 +38,7 @@
     },
     {
      "tipo": "video",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Congela e derrete | Dança da estátua gelada",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/03-congela-e-derrete.mp4",
      "tamanho_bytes": 82352257,
@@ -47,7 +50,47 @@
      "conteudo_para_criancas": true
     },
     {
+     "tipo": "video",
+     "adicionado_em": "2027-01-01T16:42:00-03:00",
+     "titulo": "Pula o número! | Conta de 1 a 10 pulando amarelinha",
+     "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/04-pula-o-numero.mp4",
+     "tamanho_bytes": 73102504,
+     "duracao_segundos": 87,
+     "resolucao": "1920x1080",
+     "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/04-pula-o-numero-capa.jpg",
+     "descricao": "Um, dois, três, pula! O Tum, o Ploc e a Pim contam de 1 a 10 numa amarelinha gigante, depois de trás para frente e bem rapidão. No final, quem conta é você! #pulapulakids #desenhoinfantil",
+     "tags": "pula pula kids, aprender a contar, números de 1 a 10, amarelinha, contar de trás para frente, música infantil educativa",
+     "conteudo_para_criancas": true
+    },
+    {
+     "tipo": "video",
+     "adicionado_em": "2027-01-01T16:42:00-03:00",
+     "titulo": "Sopra, balão | Respiração para acalmar crianças",
+     "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/05-sopra-balao.mp4",
+     "tamanho_bytes": 53760542,
+     "duracao_segundos": 108,
+     "resolucao": "1920x1080",
+     "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/05-sopra-balao-capa.jpg",
+     "descricao": "Puxa o ar... e solta, bem devagar. A cada respiração, o balão da turma cresce mais um pouquinho, até voar lá no alto. Uma pausa calma para quando a raiva ou a tristeza apertam. #pulapulakids #desenhoinfantil",
+     "tags": "pula pula kids, respiração para crianças, acalmar criança, emoções, calma, música calma infantil, balão",
+     "conteudo_para_criancas": true
+    },
+    {
+     "tipo": "video",
+     "adicionado_em": "2027-01-01T16:42:00-03:00",
+     "titulo": "Lava, lava, bolha! | Como lavar as mãos em 20 segundos",
+     "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/06-lava-lava-bolha.mp4",
+     "tamanho_bytes": 72541856,
+     "duracao_segundos": 83,
+     "resolucao": "1920x1080",
+     "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/06-lava-lava-bolha-capa.jpg",
+     "descricao": "Palma com palma, as costas, entre os dedos, o dedão e as unhas! Conte até dez duas vezes com a turma: são vinte segundos, o tempo certo para deixar as mãos limpinhas. #pulapulakids #desenhoinfantil",
+     "tags": "pula pula kids, lavar as mãos, higiene infantil, como lavar as mãos, hora do banho, bolhas de sabão, música educativa",
+     "conteudo_para_criancas": true
+    },
+    {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "O maior respingo",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/01-o-maior-respingo.mp4",
      "tamanho_bytes": 19533964,
@@ -60,6 +103,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Trava-língua do sapo",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/02-trava-lingua-do-sapo.mp4",
      "tamanho_bytes": 20369023,
@@ -72,6 +116,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Conta até 10!",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/03-conta-ate-10.mp4",
      "tamanho_bytes": 16145163,
@@ -84,6 +129,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Dança com a gente!",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/04-danca-com-a-gente.mp4",
      "tamanho_bytes": 21854107,
@@ -96,6 +142,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Brincadeira da estátua!",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/05-brincadeira-da-estatua.mp4",
      "tamanho_bytes": 20061728,
@@ -108,6 +155,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Torta de quê?",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/06-torta-de-que.mp4",
      "tamanho_bytes": 14449996,
@@ -120,6 +168,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Que barulho é esse?",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/07-que-barulho-e-esse.mp4",
      "tamanho_bytes": 8097419,
@@ -132,6 +181,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Respira com a gente!",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/08-respira-com-a-gente.mp4",
      "tamanho_bytes": 7559468,
@@ -144,6 +194,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Quem fica congelado?",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/09-quem-fica-congelado.mp4",
      "tamanho_bytes": 19680279,
@@ -152,6 +203,32 @@
      "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/09-quem-fica-congelado-capa.jpg",
      "descricao": "Agora é a sua vez! Dança com a turma e não se mexe quando congelar. Vale piscar? #pulapulakids #desenhoinfantil #shorts",
      "tags": "pula pula kids, dança da estátua, congela, sorvete, brincadeira infantil, shorts",
+     "conteudo_para_criancas": true
+    },
+    {
+     "tipo": "short",
+     "adicionado_em": "2027-01-01T16:42:00-03:00",
+     "titulo": "Conta rapidão!",
+     "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/10-conta-rapidao.mp4",
+     "tamanho_bytes": 15106315,
+     "duracao_segundos": 16,
+     "resolucao": "1080x1920",
+     "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/10-conta-rapidao-capa.jpg",
+     "descricao": "De 1 a 10 e de 10 a 1, sem parar! Você consegue acompanhar? #pulapulakids #desenhoinfantil #shorts",
+     "tags": "pula pula kids, contar rápido, números, desafio infantil, shorts",
+     "conteudo_para_criancas": true
+    },
+    {
+     "tipo": "short",
+     "adicionado_em": "2027-01-01T16:42:00-03:00",
+     "titulo": "Sopra o balão!",
+     "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/11-sopra-o-balao.mp4",
+     "tamanho_bytes": 13250979,
+     "duracao_segundos": 38,
+     "resolucao": "1080x1920",
+     "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pula-pula-kids/11-sopra-o-balao-capa.jpg",
+     "descricao": "Três respirações bem calmas e o balão sai voando. #pulapulakids #desenhoinfantil #shorts",
+     "tags": "pula pula kids, respiração para crianças, balão, calma, shorts",
      "conteudo_para_criancas": true
     }
    ]
@@ -166,6 +243,7 @@
    "itens": [
     {
      "tipo": "video",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Lumi e o farol que esqueceu de piscar | Historinha para dormir",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/01-lumi-e-o-farol-que-esqueceu-de-piscar.mp4",
      "tamanho_bytes": 81780360,
@@ -178,6 +256,7 @@
     },
     {
      "tipo": "video",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Uma estrela, pim! | Música infantil para contar",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/02-uma-estrela-pim.mp4",
      "tamanho_bytes": 71377151,
@@ -190,6 +269,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Por que o vaga-lume pisca?",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/01-por-que-o-vaga-lume-pisca.mp4",
      "tamanho_bytes": 9019494,
@@ -202,6 +282,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Que barulhinho é esse?",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/02-que-barulhinho-e-esse.mp4",
      "tamanho_bytes": 7543020,
@@ -214,6 +295,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Respira com a Lumi",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/03-respira-com-a-lumi.mp4",
      "tamanho_bytes": 14158739,
@@ -226,6 +308,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "A estrela mais perguntadeira",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/04-a-estrela-mais-perguntadeira.mp4",
      "tamanho_bytes": 6162118,
@@ -238,6 +321,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Não é com força, é com calma",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/05-nao-e-com-forca-e-com-calma.mp4",
      "tamanho_bytes": 6751714,
@@ -250,6 +334,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Pequeno no tamanho, enorme na ajuda",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/06-pequeno-no-tamanho.mp4",
      "tamanho_bytes": 6195991,
@@ -262,6 +347,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Respira com o farol",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/07-respira-com-o-farol.mp4",
      "tamanho_bytes": 8131144,
@@ -274,6 +360,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Uma estrela, pim!",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/08-uma-estrela-pim.mp4",
      "tamanho_bytes": 7097987,
@@ -286,6 +373,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Agora só você! Conta bem alto!",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/09-agora-so-voce.mp4",
      "tamanho_bytes": 10456375,
@@ -308,6 +396,7 @@
    "itens": [
     {
      "tipo": "video",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Bom Dia, Mundo! | Música para aprender a dizer oi em 8 países",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/11-bom-dia-mundo.mp4",
      "tamanho_bytes": 59423503,
@@ -320,6 +409,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "A torre que tinha coceira #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/s1-a-torre-que-tinha-coceira.mp4",
      "tamanho_bytes": 17943430,
@@ -342,6 +432,7 @@
    "itens": [
     {
      "tipo": "video",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "O Rio que Esqueceu o Caminho | Historinha para crianças | Planeta dos Pequenos",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/01-o-rio-que-esqueceu-o-caminho.mp4",
      "tamanho_bytes": 30835629,
@@ -354,6 +445,7 @@
     },
     {
      "tipo": "video",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Fundo, Fundo, Fundo 🐙 Música Infantil do Fundo do Mar | Planeta dos Pequenos",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/02-musica-fundo-fundo-fundo.mp4",
      "tamanho_bytes": 30737301,
@@ -366,6 +458,7 @@
     },
     {
      "tipo": "video",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "O Deserto Acorda de Noite 🌙 Música Infantil dos Bichos do Deserto | Planeta dos Pequenos",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/04-musica-o-deserto-acorda-de-noite.mp4",
      "tamanho_bytes": 30749183,
@@ -378,6 +471,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Por que o flamingo é cor-de-rosa? 🦩 #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/short-01-por-que-o-flamingo-e-cor-de-rosa.mp4",
      "tamanho_bytes": 19382503,
@@ -390,6 +484,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Conte as folhas comigo! 🍂 1, 2, 3, 4, 5 #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/short-02-conte-as-folhas-comigo.mp4",
      "tamanho_bytes": 17347462,
@@ -402,6 +497,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Por que o rio desce? 💧 #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/short-03-por-que-o-rio-desce.mp4",
      "tamanho_bytes": 13823426,
@@ -414,6 +510,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Passo, passo, pulinho! Que som é esse? 👂 #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/short-04-passo-passo-pulinho.mp4",
      "tamanho_bytes": 11425689,
@@ -426,6 +523,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Fundo, fundo, fundo! 🌊 Cante com a gente #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/short-05-vem-mergulhar.mp4",
      "tamanho_bytes": 21600840,
@@ -438,6 +536,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Quantos bichos tem no fundo do mar? 🐙 #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/short-06-quantos-bichos-tem-no-fundo.mp4",
      "tamanho_bytes": 19606067,
@@ -450,6 +549,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Quem acorda de noite no deserto? 🦊 #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/short-07-acorda-raposinha.mp4",
      "tamanho_bytes": 16130323,
@@ -462,6 +562,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Dorme... ou ACORDA? 😴 Brinque junto! #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/planeta-dos-pequenos/short-08-dorme-ou-acorda.mp4",
      "tamanho_bytes": 11445616,
@@ -484,6 +585,7 @@
    "itens": [
     {
      "tipo": "video",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Psiu! O Caracol Está no Filme | Pipoca Kids",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/psiu-o-caracol-esta-no-filme.mp4",
      "tamanho_bytes": 82242427,
@@ -496,6 +598,7 @@
     },
     {
      "tipo": "video",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "A Fila Andou! | Música Infantil | Pipoca Kids",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/a-fila-andou.mp4",
      "tamanho_bytes": 82402787,
@@ -508,6 +611,7 @@
     },
     {
      "tipo": "video",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Bolha, Bolhinha! | Música de Lavar as Mãos | Pipoca Kids",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/bolha-bolhinha.mp4",
      "tamanho_bytes": 82561617,
@@ -520,6 +624,7 @@
     },
     {
      "tipo": "video",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Aperta o Cinto! | Música Infantil de Trânsito | Pipoca Kids",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/aperta-o-cinto.mp4",
      "tamanho_bytes": 80869669,
@@ -532,6 +637,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Por que a pipoca estoura? 🍿",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/por-que-a-pipoca-estoura.mp4",
      "tamanho_bytes": 36360123,
@@ -544,6 +650,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Será que você fica parado até o DEZ?",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/fica-parado-ate-o-dez.mp4",
      "tamanho_bytes": 36897924,
@@ -556,6 +663,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Um passinho pra frente! Dança com a gente",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/um-passinho-pra-frente.mp4",
      "tamanho_bytes": 17163150,
@@ -568,6 +676,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Caiu? A gente ajuda!",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/caiu-a-gente-ajuda.mp4",
      "tamanho_bytes": 25672363,
@@ -580,6 +689,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Onde fica o botão de volume?",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/onde-fica-o-botao-de-volume.mp4",
      "tamanho_bytes": 20663891,
@@ -592,6 +702,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Como acordar um caracol?",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/como-acordar-um-caracol.mp4",
      "tamanho_bytes": 18987458,
@@ -604,6 +715,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "O caracol levou um susto!",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/o-caracol-levou-um-susto.mp4",
      "tamanho_bytes": 11535686,
@@ -616,6 +728,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Lave a mão com a gente!",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/lave-a-mao-com-a-gente.mp4",
      "tamanho_bytes": 33042344,
@@ -628,6 +741,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Pra que serve o sabão?",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/pra-que-serve-o-sabao.mp4",
      "tamanho_bytes": 16126945,
@@ -640,6 +754,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Dança da bolhinha!",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/danca-da-bolhinha.mp4",
      "tamanho_bytes": 23205130,
@@ -652,6 +767,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Faz clique com a gente!",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/faz-clique-com-a-gente.mp4",
      "tamanho_bytes": 13991092,
@@ -664,6 +780,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Vermelho ou verde?",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/vermelho-ou-verde.mp4",
      "tamanho_bytes": 14167766,
@@ -676,6 +793,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Bora passear?",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/bora-passear.mp4",
      "tamanho_bytes": 20058821,
@@ -688,6 +806,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Palavrinhas que abrem portas",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/palavrinhas-que-abrem-portas.mp4",
      "tamanho_bytes": 13972662,
@@ -700,6 +819,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "A pipoca mais barulhenta do Brasil",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/pipoca-kids/a-pipoca-mais-barulhenta.mp4",
      "tamanho_bytes": 20655796,
@@ -722,6 +842,7 @@
    "itens": [
     {
      "tipo": "video",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "A carta sem nome 💌 | Historinha em massinha | Vila da Alegria",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/historia-a-carta-sem-nome.mp4",
      "tamanho_bytes": 69016268,
@@ -734,6 +855,7 @@
     },
     {
      "tipo": "video",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Amassa a massa 🍞 | Música infantil com letra | Vila da Alegria",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/musica-amassa-a-massa.mp4",
      "tamanho_bytes": 56932769,
@@ -746,6 +868,7 @@
     },
     {
      "tipo": "video",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Bê-á-bá da Filó 🔤 | Música das vogais com letra | Vila da Alegria",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/musica-be-a-ba-da-filo.mp4",
      "tamanho_bytes": 51277462,
@@ -758,6 +881,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "O que essa bolinha vai virar? 🥕 #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/short-o-que-essa-bolinha-vai-virar.mp4",
      "tamanho_bytes": 10918446,
@@ -770,6 +894,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "De quem é essa carta? 💌 #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/short-carta-so-com-um-desenho.mp4",
      "tamanho_bytes": 8429316,
@@ -782,6 +907,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "A capivara detetive 🔎 #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/short-a-primeira-pista.mp4",
      "tamanho_bytes": 6072137,
@@ -794,6 +920,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Pra quem é essa carta? 🥹 #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/short-para-o-amigo-que-nunca-recebe-carta.mp4",
      "tamanho_bytes": 7951771,
@@ -806,6 +933,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Amassa a massa, minha gente! 🍞 #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/short-amassa-a-massa.mp4",
      "tamanho_bytes": 5797930,
@@ -818,6 +946,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Como se faz pão? 🍞 #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/short-trigo-agua-sal-e-fermento.mp4",
      "tamanho_bytes": 11612217,
@@ -830,6 +959,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Psiu! A massa está dormindo 🤫 #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/short-psiu-a-massa-esta-dormindo.mp4",
      "tamanho_bytes": 14677998,
@@ -842,6 +972,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "A de abelha, E de escola! 🐝 #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/short-a-de-abelha.mp4",
      "tamanho_bytes": 11032632,
@@ -854,6 +985,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Bê com A dá bá! 🍌 #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/short-be-com-a-da-ba.mp4",
      "tamanho_bytes": 12738172,
@@ -866,6 +998,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Agora é a sua vez de cantar! 🎤 #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/vila-da-alegria/short-cante-com-a-filo.mp4",
      "tamanho_bytes": 15122788,
@@ -888,6 +1021,7 @@
    "itens": [
     {
      "tipo": "video",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "O Espirro Colorido do Musgo | História infantil para dormir e brincar | Turminha do Encanto",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/turminha-do-encanto/01-o-espirro-colorido-do-musgo.mp4",
      "tamanho_bytes": 32072493,
@@ -900,6 +1034,7 @@
     },
     {
      "tipo": "video",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "A Dança do Pompom | Música infantil das cores | Turminha do Encanto",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/turminha-do-encanto/02-a-danca-do-pompom.mp4",
      "tamanho_bytes": 29644632,
@@ -912,6 +1047,7 @@
     },
     {
      "tipo": "video",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Asa, Rabo e Nariz | Música infantil das partes do corpo | Turminha do Encanto",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/turminha-do-encanto/03-asa-rabo-e-nariz.mp4",
      "tamanho_bytes": 30042732,
@@ -924,6 +1060,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "O que é, o que é? Adivinha com o Bolota! #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/turminha-do-encanto/short-01-o-que-e-o-que-e.mp4",
      "tamanho_bytes": 27653772,
@@ -936,6 +1073,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "O segredo do Musgo: olha o que sai desse espirro! #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/turminha-do-encanto/short-02-o-segredo-do-musgo.mp4",
      "tamanho_bytes": 16966992,
@@ -948,6 +1086,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Cheira a flor, sopra a pena: respiração para crianças #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/turminha-do-encanto/short-03-cheira-a-flor-sopra-a-pena.mp4",
      "tamanho_bytes": 15603016,
@@ -960,6 +1099,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "O espirro mais lindo do bosque! #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/turminha-do-encanto/short-04-o-espirro-mais-lindo.mp4",
      "tamanho_bytes": 24705160,
@@ -972,6 +1112,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Pom, pom, pompom! Bate palma e roda! #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/turminha-do-encanto/short-05-danca-do-pompom.mp4",
      "tamanho_bytes": 28633979,
@@ -984,6 +1125,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Cadê o nariz? Tá aqui! Atchim! #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/turminha-do-encanto/short-06-cade-o-nariz.mp4",
      "tamanho_bytes": 13840574,
@@ -996,6 +1138,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Bate o pezinho: toc, toc, toc! #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/turminha-do-encanto/short-07-bate-o-pezinho.mp4",
      "tamanho_bytes": 17097842,
@@ -1008,6 +1151,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Você não tem asa? Abre os braços e voa! #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/turminha-do-encanto/short-08-abre-os-bracos-e-voa.mp4",
      "tamanho_bytes": 23715294,
@@ -1020,6 +1164,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Nariz, barriga, pezinho e mão: cada vez mais rápido! #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/turminha-do-encanto/short-09-cada-vez-mais-rapido.mp4",
      "tamanho_bytes": 32399833,
@@ -1042,6 +1187,7 @@
    "itens": [
     {
      "tipo": "video",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "O Dia em que o Solzinho Dormiu Demais ☀️ Historinha Infantil | Solzinho Kids",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/o-dia-em-que-o-solzinho-dormiu-demais.mp4",
      "tamanho_bytes": 82219870,
@@ -1054,6 +1200,7 @@
     },
     {
      "tipo": "video",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "De Ladinho 🦀 A Dança do Belisco | Música Infantil para Dançar | Solzinho Kids",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/de-ladinho-a-danca-do-belisco.mp4",
      "tamanho_bytes": 82479017,
@@ -1066,6 +1213,7 @@
     },
     {
      "tipo": "video",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Gira, Girassol 🌻 Música Infantil com Movimentos | Solzinho Kids",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/gira-girassol.mp4",
      "tamanho_bytes": 82370272,
@@ -1078,6 +1226,7 @@
     },
     {
      "tipo": "video",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "A Manga que Não Queria Cair 🥭 Historinha sobre Paciência | Solzinho Kids",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/a-manga-que-nao-queria-cair.mp4",
      "tamanho_bytes": 81540727,
@@ -1090,6 +1239,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Que sombra é essa? 🌵 Adivinha para crianças #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/que-sombra-e-essa.mp4",
      "tamanho_bytes": 14337742,
@@ -1102,6 +1252,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Tum, tum, tá! Bate palma com o Belisco 👏 #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/bate-palma-tum-tum-ta.mp4",
      "tamanho_bytes": 23279134,
@@ -1114,6 +1265,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Direita ou esquerda? Dança do caranguejo 🦀 #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/de-ladinho-direita-ou-esquerda.mp4",
      "tamanho_bytes": 26621545,
@@ -1126,6 +1278,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Um, dois, três, BOM DIA! ☀️ #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/um-dois-tres-bom-dia.mp4",
      "tamanho_bytes": 23791735,
@@ -1138,6 +1291,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Bem baixinho... agora GRANDÃO! 🎶 #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/bem-baixinho-ou-grandao.mp4",
      "tamanho_bytes": 29611449,
@@ -1150,6 +1304,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Gira a mão e gira o pé! 🌻 #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/gira-a-mao-e-gira-o-pe.mp4",
      "tamanho_bytes": 33838704,
@@ -1162,6 +1317,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Você consegue girar RAPIDÃO? 🌻💨 #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/gira-cada-vez-mais-rapido.mp4",
      "tamanho_bytes": 73731843,
@@ -1174,6 +1330,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Shhh... o girassol dormiu 🌙🌻 #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/o-girassol-dormiu.mp4",
      "tamanho_bytes": 18089017,
@@ -1186,6 +1343,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Psiu, Solzinho! Cadê a manhã? 😴☀️ #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/psiu-solzinho-acorda.mp4",
      "tamanho_bytes": 22564952,
@@ -1198,6 +1356,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Caranguejo não anda pra frente! 🦀 #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/caranguejo-nao-anda-pra-frente.mp4",
      "tamanho_bytes": 17196348,
@@ -1210,6 +1369,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "O que é AMARELO na sua casa? 💛 Desafio do Belisco #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/solzinho-kids/o-que-e-amarelo-na-sua-casa.mp4",
      "tamanho_bytes": 21228845,
@@ -1227,11 +1387,12 @@
    "pagina": "https://github.com/itacardioads-maker/canais-kids-videos/tree/main/encanto-da-crianca",
    "foto_de_perfil": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/encanto-da-crianca-foto-de-perfil.png",
    "capa_do_canal": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/encanto-da-crianca-capa.jpg",
-   "videos": 2,
-   "shorts": 2,
+   "videos": 4,
+   "shorts": 10,
    "itens": [
     {
      "tipo": "video",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "O Riso do Urso Bento 🧸 Historinha Infantil sobre Contar a Verdade | Encanto da criança",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/o-riso-do-urso-bento.mp4",
      "tamanho_bytes": 32841010,
@@ -1244,6 +1405,7 @@
     },
     {
      "tipo": "video",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Põe na Cesta! 🧺 Música para Contar até 5 na Feira | Encanto da criança",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/poe-na-cesta.mp4",
      "tamanho_bytes": 32672080,
@@ -1255,7 +1417,34 @@
      "conteudo_para_criancas": true
     },
     {
+     "tipo": "video",
+     "adicionado_em": "2027-01-01T16:42:00-03:00",
+     "titulo": "Cadê o Meu Par? 🧦 Música das Meias para Achar o Par e Aprender as Cores | Encanto da criança",
+     "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/cade-o-meu-par.mp4",
+     "tamanho_bytes": 32587378,
+     "duracao_segundos": 85,
+     "resolucao": "1920x1080",
+     "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/cade-o-meu-par-capa.jpg",
+     "descricao": "Na lavanderia da Vó Nena, as meias se perderam! Qual combina com qual?\n\nAzul, vermelha, verde e amarela: procure junto com a Clara e o Davi, junte os pares e descubra o que fazer com a meia que ficou sozinha.\n\nRefrão:\nPar com par, vamos guardar,\ndobra, abraça e põe no lugar!\n\n#musicainfantil #cores #encantodacrianca",
+     "tags": "música infantil, achar o par, cores para crianças, meias, jogo de pares, arrumar a roupa, música com gestos, educação infantil, encanto da criança",
+     "conteudo_para_criancas": true
+    },
+    {
+     "tipo": "video",
+     "adicionado_em": "2027-01-01T16:42:00-03:00",
+     "titulo": "Respira, Passarinho 🐦 Música Calma para Respirar e Relaxar | Encanto da criança",
+     "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/respira-passarinho.mp4",
+     "tamanho_bytes": 32642833,
+     "duracao_segundos": 112,
+     "resolucao": "1920x1080",
+     "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/respira-passarinho-capa.jpg",
+     "descricao": "O Davi ficou com o coração apressado. Na rede da varanda, a Vó Nena ensina: puxa o ar e abre as asas, solta o ar e fecha as asas.\n\nUma música bem devagar para respirar junto na hora da birra, do susto ou antes de dormir.\n\n#musicaparadormir #respiracao #encantodacrianca",
+     "tags": "música calma infantil, respiração para crianças, acalmar criança, hora de dormir, emoções, relaxamento infantil, ninar, educação infantil, encanto da criança",
+     "conteudo_para_criancas": true
+    },
+    {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "O truque da espuma 🫧 Lavar as mãos em 4 passos #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/o-truque-da-espuma.mp4",
      "tamanho_bytes": 16573821,
@@ -1268,6 +1457,7 @@
     },
     {
      "tipo": "short",
+     "adicionado_em": "2027-01-01T16:10:00-03:00",
      "titulo": "Ele provou o limão... olha a careta! 🍋 #shorts",
      "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/careta-de-limao.mp4",
      "tamanho_bytes": 22406860,
@@ -1276,6 +1466,110 @@
      "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/careta-de-limao-capa.jpg",
      "descricao": "Quatro limões bem azedinhos: faz careta, Davizinho! Corte da música “Põe na Cesta!”. #shorts #musicainfantil #encantodacrianca",
      "tags": "careta, limão, música infantil, contar até 4, contar até 5, frutas, shorts infantil",
+     "conteudo_para_criancas": true
+    },
+    {
+     "tipo": "short",
+     "adicionado_em": "2027-01-01T16:42:00-03:00",
+     "titulo": "Põe na cesta: um, dois, três! 🧺 Faz os gestos com a gente #shorts",
+     "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/um-dois-tres-poe-na-cesta.mp4",
+     "tamanho_bytes": 14788353,
+     "duracao_segundos": 24,
+     "resolucao": "1080x1920",
+     "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/um-dois-tres-poe-na-cesta-capa.jpg",
+     "descricao": "Duas mãos na cesta e os dedinhos contando. Faz junto! Corte da música “Põe na Cesta!”. #shorts #musicainfantil #encantodacrianca",
+     "tags": "música com gestos, contar até 3, dança infantil, feira, frutas, shorts infantil",
+     "conteudo_para_criancas": true
+    },
+    {
+     "tipo": "short",
+     "adicionado_em": "2027-01-01T16:42:00-03:00",
+     "titulo": "De quem são esses pezinhos? 👣 #shorts",
+     "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/os-dois-pezinhos-da-cortina.mp4",
+     "tamanho_bytes": 9178265,
+     "duracao_segundos": 27,
+     "resolucao": "1080x1920",
+     "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/os-dois-pezinhos-da-cortina-capa.jpg",
+     "descricao": "O Davi se escondeu atrás da cortina, mas os pezinhos ficaram de fora. Corte da historinha “O Riso do Urso Bento”. #shorts #historinhainfantil #encantodacrianca",
+     "tags": "historinha infantil, esconde esconde, contar a verdade, irmãos, urso de pelúcia, shorts infantil",
+     "conteudo_para_criancas": true
+    },
+    {
+     "tipo": "short",
+     "adicionado_em": "2027-01-01T16:42:00-03:00",
+     "titulo": "O riso do urso MUDOU! 🧸😂 #shorts",
+     "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/o-riso-do-urso-mudou.mp4",
+     "tamanho_bytes": 9532423,
+     "duracao_segundos": 22,
+     "resolucao": "1080x1920",
+     "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/o-riso-do-urso-mudou-capa.jpg",
+     "descricao": "A Vó Nena consertou o Urso Bento, e o riso dele ficou diferente. Aperta para ouvir! Corte da historinha “O Riso do Urso Bento”. #shorts #historinhainfantil #encantodacrianca",
+     "tags": "urso de pelúcia, risada, historinha infantil, conserto de brinquedos, shorts infantil",
+     "conteudo_para_criancas": true
+    },
+    {
+     "tipo": "short",
+     "adicionado_em": "2027-01-01T16:42:00-03:00",
+     "titulo": "Já secou? E agora? E agora, agora? ☀️ #shorts",
+     "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/ja-secou-e-agora.mp4",
+     "tamanho_bytes": 5415124,
+     "duracao_segundos": 15,
+     "resolucao": "1080x1920",
+     "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/ja-secou-e-agora-capa.jpg",
+     "descricao": "A coisa mais difícil do mundo: esperar! Corte da historinha “O Riso do Urso Bento”. #shorts #historinhainfantil #encantodacrianca",
+     "tags": "esperar, paciência para crianças, historinha infantil, nuvens, quintal, shorts infantil",
+     "conteudo_para_criancas": true
+    },
+    {
+     "tipo": "short",
+     "adicionado_em": "2027-01-01T16:42:00-03:00",
+     "titulo": "Ele contou a verdade e olha o que a vovó fez 💛 #shorts",
+     "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/contar-a-verdade.mp4",
+     "tamanho_bytes": 6668572,
+     "duracao_segundos": 19,
+     "resolucao": "1080x1920",
+     "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/contar-a-verdade-capa.jpg",
+     "descricao": "Errar acontece. Contar a verdade ajuda a consertar. Corte da historinha “O Riso do Urso Bento”. #shorts #historinhainfantil #encantodacrianca",
+     "tags": "contar a verdade, historinha infantil, vovó, emoções, shorts infantil",
+     "conteudo_para_criancas": true
+    },
+    {
+     "tipo": "short",
+     "adicionado_em": "2027-01-01T16:42:00-03:00",
+     "titulo": "A meia ficou sem par... e virou outra coisa! 🧦 #shorts",
+     "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/a-meia-sem-par.mp4",
+     "tamanho_bytes": 15756841,
+     "duracao_segundos": 28,
+     "resolucao": "1080x1920",
+     "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/a-meia-sem-par-capa.jpg",
+     "descricao": "O que dá para fazer com uma meia que ficou sozinha? A Clara descobriu! Corte da música “Cadê o Meu Par?”. #shorts #musicainfantil #encantodacrianca",
+     "tags": "meia, fantoche de meia, criatividade, música infantil, shorts infantil",
+     "conteudo_para_criancas": true
+    },
+    {
+     "tipo": "short",
+     "adicionado_em": "2027-01-01T16:42:00-03:00",
+     "titulo": "Cadê o par da meia AMARELA? 💛 Ache antes do fim #shorts",
+     "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/cade-o-par-da-meia-amarela.mp4",
+     "tamanho_bytes": 8843321,
+     "duracao_segundos": 14,
+     "resolucao": "1080x1920",
+     "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/cade-o-par-da-meia-amarela-capa.jpg",
+     "descricao": "Olho no varal! Ache o par da meia amarela de bolinha. Corte da música “Cadê o Meu Par?”. #shorts #cores #encantodacrianca",
+     "tags": "achar o par, cores, amarelo, jogo para crianças, shorts infantil",
+     "conteudo_para_criancas": true
+    },
+    {
+     "tipo": "short",
+     "adicionado_em": "2027-01-01T16:42:00-03:00",
+     "titulo": "Respira comigo: abre as asas, fecha as asas 🐦 #shorts",
+     "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/respira-comigo.mp4",
+     "tamanho_bytes": 9965345,
+     "duracao_segundos": 23,
+     "resolucao": "1080x1920",
+     "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/encanto-da-crianca/respira-comigo-capa.jpg",
+     "descricao": "Uma respiração de passarinho para acalmar o coração apressado. Corte da música “Respira, Passarinho”. #shorts #respiracao #encantodacrianca",
+     "tags": "respiração, acalmar criança, relaxamento, música calma, shorts infantil",
      "conteudo_para_criancas": true
     }
    ]

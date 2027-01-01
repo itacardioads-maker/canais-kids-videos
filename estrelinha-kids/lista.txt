@@ -5,6 +5,7 @@ Capa do canal: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-
 
 ---
 Tipo: vídeo
+Adicionado em: 01/01/2027 às 16:10
 Título: Lumi e o farol que esqueceu de piscar | Historinha para dormir
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/01-lumi-e-o-farol-que-esqueceu-de-piscar.mp4
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/01-lumi-e-o-farol-que-esqueceu-de-piscar-capa.jpg
@@ -15,6 +16,7 @@ Conteúdo para crianças: sim
 
 ---
 Tipo: vídeo
+Adicionado em: 01/01/2027 às 16:10
 Título: Uma estrela, pim! | Música infantil para contar
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/02-uma-estrela-pim.mp4
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/02-uma-estrela-pim-capa.jpg
@@ -25,6 +27,7 @@ Conteúdo para crianças: sim
 
 ---
 Tipo: short
+Adicionado em: 01/01/2027 às 16:10
 Título: Por que o vaga-lume pisca?
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/01-por-que-o-vaga-lume-pisca.mp4
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/01-por-que-o-vaga-lume-pisca-capa.jpg
@@ -35,6 +38,7 @@ Conteúdo para crianças: sim
 
 ---
 Tipo: short
+Adicionado em: 01/01/2027 às 16:10
 Título: Que barulhinho é esse?
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/02-que-barulhinho-e-esse.mp4
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/02-que-barulhinho-e-esse-capa.jpg
@@ -45,6 +49,7 @@ Conteúdo para crianças: sim
 
 ---
 Tipo: short
+Adicionado em: 01/01/2027 às 16:10
 Título: Respira com a Lumi
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/03-respira-com-a-lumi.mp4
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/03-respira-com-a-lumi-capa.jpg
@@ -55,6 +60,7 @@ Conteúdo para crianças: sim
 
 ---
 Tipo: short
+Adicionado em: 01/01/2027 às 16:10
 Título: A estrela mais perguntadeira
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/04-a-estrela-mais-perguntadeira.mp4
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/04-a-estrela-mais-perguntadeira-capa.jpg
@@ -65,6 +71,7 @@ Conteúdo para crianças: sim
 
 ---
 Tipo: short
+Adicionado em: 01/01/2027 às 16:10
 Título: Não é com força, é com calma
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/05-nao-e-com-forca-e-com-calma.mp4
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/05-nao-e-com-forca-e-com-calma-capa.jpg
@@ -75,6 +82,7 @@ Conteúdo para crianças: sim
 
 ---
 Tipo: short
+Adicionado em: 01/01/2027 às 16:10
 Título: Pequeno no tamanho, enorme na ajuda
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/06-pequeno-no-tamanho.mp4
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/06-pequeno-no-tamanho-capa.jpg
@@ -85,6 +93,7 @@ Conteúdo para crianças: sim
 
 ---
 Tipo: short
+Adicionado em: 01/01/2027 às 16:10
 Título: Respira com o farol
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/07-respira-com-o-farol.mp4
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/07-respira-com-o-farol-capa.jpg
@@ -95,6 +104,7 @@ Conteúdo para crianças: sim
 
 ---
 Tipo: short
+Adicionado em: 01/01/2027 às 16:10
 Título: Uma estrela, pim!
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/08-uma-estrela-pim.mp4
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/08-uma-estrela-pim-capa.jpg
@@ -105,6 +115,7 @@ Conteúdo para crianças: sim
 
 ---
 Tipo: short
+Adicionado em: 01/01/2027 às 16:10
 Título: Agora só você! Conta bem alto!
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/09-agora-so-voce.mp4
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/estrelinha-kids/09-agora-so-voce-capa.jpg

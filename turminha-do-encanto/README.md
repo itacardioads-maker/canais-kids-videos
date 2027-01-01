@@ -16,6 +16,8 @@ A mesma lista em texto: https://raw.githubusercontent.com/itacardioads-maker/can
 
 Tipo: vídeo, 4 min 17 s, 1920x1080, 32 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/turminha-do-encanto/01-o-espirro-colorido-do-musgo.mp4
 
 Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/turminha-do-encanto/01-o-espirro-colorido-do-musgo-capa.jpg
@@ -49,6 +51,8 @@ Conteúdo para crianças: sim
 ### A Dança do Pompom | Música infantil das cores | Turminha do Encanto
 
 Tipo: vídeo, 1 min 59 s, 1920x1080, 30 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/turminha-do-encanto/02-a-danca-do-pompom.mp4
 
@@ -89,6 +93,8 @@ Conteúdo para crianças: sim
 ### Asa, Rabo e Nariz | Música infantil das partes do corpo | Turminha do Encanto
 
 Tipo: vídeo, 1 min 59 s, 1920x1080, 30 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/turminha-do-encanto/03-asa-rabo-e-nariz.mp4
 
@@ -132,6 +138,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 42 s, 1080x1920, 28 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/turminha-do-encanto/short-01-o-que-e-o-que-e.mp4
 
 Título:
@@ -157,6 +165,8 @@ Conteúdo para crianças: sim
 ### O segredo do Musgo: olha o que sai desse espirro! #shorts
 
 Tipo: short, 20 s, 1080x1920, 17 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/turminha-do-encanto/short-02-o-segredo-do-musgo.mp4
 
@@ -184,6 +194,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 33 s, 1080x1920, 16 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/turminha-do-encanto/short-03-cheira-a-flor-sopra-a-pena.mp4
 
 Título:
@@ -209,6 +221,8 @@ Conteúdo para crianças: sim
 ### O espirro mais lindo do bosque! #shorts
 
 Tipo: short, 24 s, 1080x1920, 25 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/turminha-do-encanto/short-04-o-espirro-mais-lindo.mp4
 
@@ -236,6 +250,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 18 s, 1080x1920, 29 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/turminha-do-encanto/short-05-danca-do-pompom.mp4
 
 Título:
@@ -261,6 +277,8 @@ Conteúdo para crianças: sim
 ### Cadê o nariz? Tá aqui! Atchim! #shorts
 
 Tipo: short, 12 s, 1080x1920, 14 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/turminha-do-encanto/short-06-cade-o-nariz.mp4
 
@@ -288,6 +306,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 14 s, 1080x1920, 17 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/turminha-do-encanto/short-07-bate-o-pezinho.mp4
 
 Título:
@@ -314,6 +334,8 @@ Conteúdo para crianças: sim
 
 Tipo: short, 20 s, 1080x1920, 24 MB
 
+Adicionado em: 01/01/2027 às 16:10
+
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/turminha-do-encanto/short-08-abre-os-bracos-e-voa.mp4
 
 Título:
@@ -339,6 +361,8 @@ Conteúdo para crianças: sim
 ### Nariz, barriga, pezinho e mão: cada vez mais rápido! #shorts
 
 Tipo: short, 28 s, 1080x1920, 32 MB
+
+Adicionado em: 01/01/2027 às 16:10
 
 MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/turminha-do-encanto/short-09-cada-vez-mais-rapido.mp4
 
