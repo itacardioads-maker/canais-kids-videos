@@ -1,7 +1,18 @@
 CANAL: Brinca mundo
-1 vídeo e 1 short
+2 vídeos e 1 short
 Foto de perfil: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/brinca-mundo-foto-de-perfil.png
 Capa do canal: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/brinca-mundo-capa.jpg
+
+---
+Tipo: vídeo
+Adicionado em: 01/01/2027 às 16:48
+Título: O Barquinho Toc-Toc | Historinha em Veneza de brinquedo
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/01-o-barquinho-toc-toc.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/01-o-barquinho-toc-toc-capa.jpg
+Descrição:
+Toquinho é um barquinho azul que não sabe cantar. Ele só sabe fazer toc. Até o dia em que a neblina de algodão chega, e esse é o único som que todo mundo consegue encontrar. Uma história sobre o seu jeito, que é só seu. Palavra nova: grazie.
+Tags: historinha infantil, história para crianças, Veneza, brinquedo de madeira, aprender italiano, autoestima, Brinca mundo
+Conteúdo para crianças: sim
 
 ---
 Tipo: vídeo

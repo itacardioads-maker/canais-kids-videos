@@ -1,5 +1,5 @@
 {
- "total_videos": 30,
+ "total_videos": 31,
  "total_shorts": 84,
  "canais": [
   {
@@ -391,9 +391,22 @@
    "pagina": "https://github.com/itacardioads-maker/canais-kids-videos/tree/main/brinca-mundo",
    "foto_de_perfil": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/brinca-mundo-foto-de-perfil.png",
    "capa_do_canal": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/brinca-mundo-capa.jpg",
-   "videos": 1,
+   "videos": 2,
    "shorts": 1,
    "itens": [
+    {
+     "tipo": "video",
+     "adicionado_em": "2027-01-01T16:48:00-03:00",
+     "titulo": "O Barquinho Toc-Toc | Historinha em Veneza de brinquedo",
+     "mp4": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/01-o-barquinho-toc-toc.mp4",
+     "tamanho_bytes": 90816358,
+     "duracao_segundos": 232,
+     "resolucao": "1920x1080",
+     "capa": "https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/01-o-barquinho-toc-toc-capa.jpg",
+     "descricao": "Toquinho é um barquinho azul que não sabe cantar. Ele só sabe fazer toc. Até o dia em que a neblina de algodão chega, e esse é o único som que todo mundo consegue encontrar. Uma história sobre o seu jeito, que é só seu. Palavra nova: grazie.",
+     "tags": "historinha infantil, história para crianças, Veneza, brinquedo de madeira, aprender italiano, autoestima, Brinca mundo",
+     "conteudo_para_criancas": true
+    },
     {
      "tipo": "video",
      "adicionado_em": "2027-01-01T16:10:00-03:00",

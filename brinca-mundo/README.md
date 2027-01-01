@@ -1,6 +1,6 @@
 # Brinca mundo
 
-1 vídeo e 1 short, prontos para publicar no YouTube. Conteúdo para crianças: sim, em todos.
+2 vídeos e 1 short, prontos para publicar no YouTube. Conteúdo para crianças: sim, em todos.
 
 Foto de perfil: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/brinca-mundo-foto-de-perfil.png
 
@@ -11,6 +11,36 @@ A mesma lista em texto: https://raw.githubusercontent.com/itacardioads-maker/can
 [Todos os canais](https://github.com/itacardioads-maker/canais-kids-videos)
 
 ## Vídeos
+
+### O Barquinho Toc-Toc | Historinha em Veneza de brinquedo
+
+Tipo: vídeo, 3 min 52 s, 1920x1080, 91 MB
+
+Adicionado em: 01/01/2027 às 16:48
+
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/01-o-barquinho-toc-toc.mp4
+
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/01-o-barquinho-toc-toc-capa.jpg
+
+Título:
+
+```text
+O Barquinho Toc-Toc | Historinha em Veneza de brinquedo
+```
+
+Descrição:
+
+```text
+Toquinho é um barquinho azul que não sabe cantar. Ele só sabe fazer toc. Até o dia em que a neblina de algodão chega, e esse é o único som que todo mundo consegue encontrar. Uma história sobre o seu jeito, que é só seu. Palavra nova: grazie.
+```
+
+Tags:
+
+```text
+historinha infantil, história para crianças, Veneza, brinquedo de madeira, aprender italiano, autoestima, Brinca mundo
+```
+
+Conteúdo para crianças: sim
 
 ### Bom Dia, Mundo! | Música para aprender a dizer oi em 8 países
 

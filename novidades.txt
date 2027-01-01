@@ -1,7 +1,23 @@
 NOVIDADES DOS CANAIS INFANTIS
-5 vídeos e 10 shorts que entraram depois dos 99 primeiros (01/01/2027 às 16:10, horário da Bahia).
+6 vídeos e 10 shorts que entraram depois dos 99 primeiros (01/01/2027 às 16:10, horário da Bahia).
 Os 99 primeiros não estão aqui. Cada item traz a data e a hora em que entrou; os mais novos ficam em cima.
 Todos os itens: conteúdo para crianças: sim. Idioma: português do Brasil.
+
+========================================
+ADICIONADOS EM 01/01/2027 às 16:48
+
+CANAL: Brinca mundo
+
+---
+Tipo: vídeo
+Adicionado em: 01/01/2027 às 16:48
+Título: O Barquinho Toc-Toc | Historinha em Veneza de brinquedo
+MP4: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/01-o-barquinho-toc-toc.mp4
+Capa: https://raw.githubusercontent.com/itacardioads-maker/canais-kids-videos/main/brinca-mundo/01-o-barquinho-toc-toc-capa.jpg
+Descrição:
+Toquinho é um barquinho azul que não sabe cantar. Ele só sabe fazer toc. Até o dia em que a neblina de algodão chega, e esse é o único som que todo mundo consegue encontrar. Uma história sobre o seu jeito, que é só seu. Palavra nova: grazie.
+Tags: historinha infantil, história para crianças, Veneza, brinquedo de madeira, aprender italiano, autoestima, Brinca mundo
+Conteúdo para crianças: sim
 
 ========================================
 ADICIONADOS EM 01/01/2027 às 16:42
